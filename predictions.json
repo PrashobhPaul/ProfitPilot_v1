@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:56:11.918637+05:30",
+  "generated_at": "2026-12-05T02:31:59.777495+05:30",
   "market_date": "2026-12-05",
   "analysis_version": "5.0-rules+news+forecast+narrative",
   "engine": "rules_engine_v5_news_fusion",
@@ -1105,6 +1105,128 @@
         "rank": 4
       },
       {
+        "symbol": "KOTAKBANK",
+        "score": 45,
+        "signal": "WATCH",
+        "confidence": "MEDIUM",
+        "current_price": 517.35,
+        "change_pct": -0.39,
+        "change": -2.0,
+        "target_price": 750.16,
+        "stop_loss": 486.31,
+        "risk_reward": 7.8,
+        "holding_category": "medium",
+        "sector": "Banking",
+        "penalty": 0,
+        "scores": {
+          "trend": 18,
+          "momentum": 6,
+          "volume": 4,
+          "breakout": 5,
+          "price_action": 6
+        },
+        "indicators": {
+          "rsi": 65.7,
+          "macd_signal": "Bearish",
+          "sma_alignment": "Full Bull (>20>50>200)",
+          "volume_ratio": 0.54,
+          "week52_pct": 1.5,
+          "bb_position": 0.79,
+          "adx": null
+        },
+        "reasons": [
+          "Full bullish SMA alignment",
+          "EMA 12/26 bullish",
+          "RSI strong (65.7)",
+          "OBV trending up",
+          "Near upper BB",
+          "Near 52W high (1.5%)"
+        ],
+        "trade_plan": {
+          "category": "long",
+          "cat_score": 7,
+          "atr": 11.31,
+          "atr_pct": 2.19,
+          "entry": {
+            "ideal_price": 508.87,
+            "limit_order": 508.51,
+            "acceptable_max": 522.52,
+            "entry_window": "09:15\u201310:15 AM IST",
+            "order_strategy": "GTC limit \u2014 no urgency",
+            "note": "Prev close \u20b9517.35 | Dip ~\u20b98.48"
+          },
+          "exit": {
+            "target_conservative": 646.69,
+            "target_ideal": 750.16,
+            "target_stretch": 853.63,
+            "upside_conservative": 27.1,
+            "upside_ideal": 47.4,
+            "upside_stretch": 67.8,
+            "hold_min_days": 180,
+            "hold_max_days": 540,
+            "hold_duration": "4\u201312 weeks",
+            "sell_trigger": "Exit if fundamentals deteriorate or \u20b9750.16 hit",
+            "hold_note": "Review monthly"
+          }
+        },
+        "name": "Kotak Mahindra Bank",
+        "verdict": "HOLD",
+        "forecasts": {
+          "1d": {
+            "label": "Tomorrow",
+            "days": 1,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 58.8,
+            "price_band": {
+              "low": 507.74,
+              "mid": 520.18,
+              "high": 532.62,
+              "move_pct_mid": 0.55
+            },
+            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1w": {
+            "label": "1 Week",
+            "days": 5,
+            "bias": "Neutral",
+            "confidence": "Medium",
+            "composite": 54.0,
+            "price_band": {
+              "low": 489.53,
+              "mid": 517.35,
+              "high": 545.17,
+              "move_pct_mid": 0.0
+            },
+            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1m": {
+            "label": "1 Month",
+            "days": 21,
+            "bias": "Neutral",
+            "confidence": "Medium",
+            "composite": 49.5,
+            "price_band": {
+              "low": 460.34,
+              "mid": 517.35,
+              "high": 574.36,
+              "move_pct_mid": 0.0
+            },
+            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          }
+        },
+        "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Momentum is flat \u2014 RSI at 66 sits in no-man's land. The stock is waiting for a trigger. Volume is thin (0.5x) \u2014 take any move with a pinch of salt. Newsflow is positive \u2014 2 items in the last 48 hours \u2014 'Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Above \u20b9517, the setup stays alive. \u20b9530 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Neutral \u2192 Neutral.",
+        "rank": 5
+      }
+    ]
+  },
+  "long_term": {
+    "label": "Long Term (6\u201318 months)",
+    "picks": [
+      {
         "symbol": "ADANIPORTS",
         "score": 44,
         "signal": "WATCH",
@@ -1115,7 +1237,7 @@
         "target_price": 2786.76,
         "stop_loss": 1806.59,
         "risk_reward": 7.8,
-        "holding_category": "medium",
+        "holding_category": "long",
         "sector": "Infrastructure",
         "penalty": 0,
         "scores": {
@@ -1150,7 +1272,7 @@
             "ideal_price": 1891.28,
             "limit_order": 1889.96,
             "acceptable_max": 1941.12,
-            "entry_window": "09:15\u201310:15 AM IST",
+            "entry_window": "09:15 AM IST (GTC)",
             "order_strategy": "GTC limit \u2014 no urgency",
             "note": "Prev close \u20b91,921.90 | Dip ~\u20b930.62"
           },
@@ -1163,7 +1285,7 @@
             "upside_stretch": 67.7,
             "hold_min_days": 180,
             "hold_max_days": 540,
-            "hold_duration": "4\u201312 weeks",
+            "hold_duration": "6\u201318 months",
             "sell_trigger": "Exit if fundamentals deteriorate or \u20b92,786.76 hit",
             "hold_note": "Review monthly"
           }
@@ -1218,13 +1340,8 @@
           }
         },
         "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 48. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Infrastructure is lagging the broader tape (score 29) \u2014 an extra headwind. Needs to resolve \u20b91,864\u2013\u20b91,968 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-        "rank": 5
-      }
-    ]
-  },
-  "long_term": {
-    "label": "Long Term (6\u201318 months)",
-    "picks": [
+        "rank": 1
+      },
       {
         "symbol": "ICICIBANK",
         "score": 43,
@@ -1338,123 +1455,6 @@
           }
         },
         "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 57. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Range-bound between \u20b91,594 and \u20b91,682. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Mildly Bearish.",
-        "rank": 1
-      },
-      {
-        "symbol": "KOTAKBANK",
-        "score": 43,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 517.35,
-        "change_pct": -0.39,
-        "change": -2.0,
-        "target_price": 750.16,
-        "stop_loss": 486.31,
-        "risk_reward": 7.8,
-        "holding_category": "long",
-        "sector": "Banking",
-        "penalty": 0,
-        "scores": {
-          "trend": 18,
-          "momentum": 6,
-          "volume": 4,
-          "breakout": 5,
-          "price_action": 6
-        },
-        "indicators": {
-          "rsi": 65.7,
-          "macd_signal": "Bearish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 0.54,
-          "week52_pct": 1.5,
-          "bb_position": 0.79,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI strong (65.7)",
-          "OBV trending up",
-          "Near upper BB",
-          "Near 52W high (1.5%)"
-        ],
-        "trade_plan": {
-          "category": "long",
-          "cat_score": 7,
-          "atr": 11.31,
-          "atr_pct": 2.19,
-          "entry": {
-            "ideal_price": 508.87,
-            "limit_order": 508.51,
-            "acceptable_max": 522.52,
-            "entry_window": "09:15 AM IST (GTC)",
-            "order_strategy": "GTC limit \u2014 no urgency",
-            "note": "Prev close \u20b9517.35 | Dip ~\u20b98.48"
-          },
-          "exit": {
-            "target_conservative": 646.69,
-            "target_ideal": 750.16,
-            "target_stretch": 853.63,
-            "upside_conservative": 27.1,
-            "upside_ideal": 47.4,
-            "upside_stretch": 67.8,
-            "hold_min_days": 180,
-            "hold_max_days": 540,
-            "hold_duration": "6\u201318 months",
-            "sell_trigger": "Exit if fundamentals deteriorate or \u20b9750.16 hit",
-            "hold_note": "Review monthly"
-          }
-        },
-        "name": "Kotak Mahindra Bank",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 53.8,
-            "price_band": {
-              "low": 504.91,
-              "mid": 517.35,
-              "high": 529.79,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 50.2,
-            "price_band": {
-              "low": 489.53,
-              "mid": 517.35,
-              "high": 545.17,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 46.6,
-            "price_band": {
-              "low": 460.34,
-              "mid": 517.35,
-              "high": 574.36,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          }
-        },
-        "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Momentum is flat \u2014 RSI at 66 sits in no-man's land. The stock is waiting for a trigger. Volume is thin (0.5x) \u2014 take any move with a pinch of salt. Newsflow is positive \u2014 3 items in the last 48 hours \u2014 'Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Range-bound between \u20b9502 and \u20b9530. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
         "rank": 2
       },
       {
@@ -2742,6 +2742,123 @@
       "rank": 9
     },
     {
+      "symbol": "KOTAKBANK",
+      "score": 45,
+      "signal": "WATCH",
+      "confidence": "MEDIUM",
+      "current_price": 517.35,
+      "change_pct": -0.39,
+      "change": -2.0,
+      "target_price": 750.16,
+      "stop_loss": 486.31,
+      "risk_reward": 7.8,
+      "holding_category": "long",
+      "sector": "Banking",
+      "penalty": 0,
+      "scores": {
+        "trend": 18,
+        "momentum": 6,
+        "volume": 4,
+        "breakout": 5,
+        "price_action": 6
+      },
+      "indicators": {
+        "rsi": 65.7,
+        "macd_signal": "Bearish",
+        "sma_alignment": "Full Bull (>20>50>200)",
+        "volume_ratio": 0.54,
+        "week52_pct": 1.5,
+        "bb_position": 0.79,
+        "adx": null
+      },
+      "reasons": [
+        "Full bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "RSI strong (65.7)",
+        "OBV trending up",
+        "Near upper BB",
+        "Near 52W high (1.5%)"
+      ],
+      "trade_plan": {
+        "category": "long",
+        "cat_score": 7,
+        "atr": 11.31,
+        "atr_pct": 2.19,
+        "entry": {
+          "ideal_price": 508.87,
+          "limit_order": 508.51,
+          "acceptable_max": 522.52,
+          "entry_window": "09:15\u201310:15 AM IST",
+          "order_strategy": "GTC limit \u2014 no urgency",
+          "note": "Prev close \u20b9517.35 | Dip ~\u20b98.48"
+        },
+        "exit": {
+          "target_conservative": 646.69,
+          "target_ideal": 750.16,
+          "target_stretch": 853.63,
+          "upside_conservative": 27.1,
+          "upside_ideal": 47.4,
+          "upside_stretch": 67.8,
+          "hold_min_days": 180,
+          "hold_max_days": 540,
+          "hold_duration": "4\u201312 weeks",
+          "sell_trigger": "Exit if fundamentals deteriorate or \u20b9750.16 hit",
+          "hold_note": "Review monthly"
+        }
+      },
+      "name": "Kotak Mahindra Bank",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 58.8,
+          "price_band": {
+            "low": 507.74,
+            "mid": 520.18,
+            "high": 532.62,
+            "move_pct_mid": 0.55
+          },
+          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Neutral",
+          "confidence": "Medium",
+          "composite": 54.0,
+          "price_band": {
+            "low": 489.53,
+            "mid": 517.35,
+            "high": 545.17,
+            "move_pct_mid": 0.0
+          },
+          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Neutral",
+          "confidence": "Medium",
+          "composite": 49.5,
+          "price_band": {
+            "low": 460.34,
+            "mid": 517.35,
+            "high": 574.36,
+            "move_pct_mid": 0.0
+          },
+          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        }
+      },
+      "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Momentum is flat \u2014 RSI at 66 sits in no-man's land. The stock is waiting for a trigger. Volume is thin (0.5x) \u2014 take any move with a pinch of salt. Newsflow is positive \u2014 2 items in the last 48 hours \u2014 'Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Above \u20b9517, the setup stays alive. \u20b9530 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Neutral \u2192 Neutral.",
+      "rank": 10
+    },
+    {
       "symbol": "ADANIPORTS",
       "score": 44,
       "signal": "WATCH",
@@ -2787,7 +2904,7 @@
           "ideal_price": 1891.28,
           "limit_order": 1889.96,
           "acceptable_max": 1941.12,
-          "entry_window": "09:15\u201310:15 AM IST",
+          "entry_window": "09:15 AM IST (GTC)",
           "order_strategy": "GTC limit \u2014 no urgency",
           "note": "Prev close \u20b91,921.90 | Dip ~\u20b930.62"
         },
@@ -2800,7 +2917,7 @@
           "upside_stretch": 67.7,
           "hold_min_days": 180,
           "hold_max_days": 540,
-          "hold_duration": "4\u201312 weeks",
+          "hold_duration": "6\u201318 months",
           "sell_trigger": "Exit if fundamentals deteriorate or \u20b92,786.76 hit",
           "hold_note": "Review monthly"
         }
@@ -2855,7 +2972,7 @@
         }
       },
       "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 48. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Infrastructure is lagging the broader tape (score 29) \u2014 an extra headwind. Needs to resolve \u20b91,864\u2013\u20b91,968 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 10
+      "rank": 11
     },
     {
       "symbol": "ICICIBANK",
@@ -2970,123 +3087,6 @@
         }
       },
       "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 57. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Range-bound between \u20b91,594 and \u20b91,682. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Mildly Bearish.",
-      "rank": 11
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "score": 43,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 517.35,
-      "change_pct": -0.39,
-      "change": -2.0,
-      "target_price": 750.16,
-      "stop_loss": 486.31,
-      "risk_reward": 7.8,
-      "holding_category": "long",
-      "sector": "Banking",
-      "penalty": 0,
-      "scores": {
-        "trend": 18,
-        "momentum": 6,
-        "volume": 4,
-        "breakout": 5,
-        "price_action": 6
-      },
-      "indicators": {
-        "rsi": 65.7,
-        "macd_signal": "Bearish",
-        "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.54,
-        "week52_pct": 1.5,
-        "bb_position": 0.79,
-        "adx": null
-      },
-      "reasons": [
-        "Full bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "RSI strong (65.7)",
-        "OBV trending up",
-        "Near upper BB",
-        "Near 52W high (1.5%)"
-      ],
-      "trade_plan": {
-        "category": "long",
-        "cat_score": 7,
-        "atr": 11.31,
-        "atr_pct": 2.19,
-        "entry": {
-          "ideal_price": 508.87,
-          "limit_order": 508.51,
-          "acceptable_max": 522.52,
-          "entry_window": "09:15 AM IST (GTC)",
-          "order_strategy": "GTC limit \u2014 no urgency",
-          "note": "Prev close \u20b9517.35 | Dip ~\u20b98.48"
-        },
-        "exit": {
-          "target_conservative": 646.69,
-          "target_ideal": 750.16,
-          "target_stretch": 853.63,
-          "upside_conservative": 27.1,
-          "upside_ideal": 47.4,
-          "upside_stretch": 67.8,
-          "hold_min_days": 180,
-          "hold_max_days": 540,
-          "hold_duration": "6\u201318 months",
-          "sell_trigger": "Exit if fundamentals deteriorate or \u20b9750.16 hit",
-          "hold_note": "Review monthly"
-        }
-      },
-      "name": "Kotak Mahindra Bank",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 53.8,
-          "price_band": {
-            "low": 504.91,
-            "mid": 517.35,
-            "high": 529.79,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-          "primary_risk": "News-driven spike may fade without volume confirmation"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 50.2,
-          "price_band": {
-            "low": 489.53,
-            "mid": 517.35,
-            "high": 545.17,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-          "primary_risk": "News-driven spike may fade without volume confirmation"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 46.6,
-          "price_band": {
-            "low": 460.34,
-            "mid": 517.35,
-            "high": 574.36,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "News flow: Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a mont",
-          "primary_risk": "News-driven spike may fade without volume confirmation"
-        }
-      },
-      "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Momentum is flat \u2014 RSI at 66 sits in no-man's land. The stock is waiting for a trigger. Volume is thin (0.5x) \u2014 take any move with a pinch of salt. Newsflow is positive \u2014 3 items in the last 48 hours \u2014 'Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 73% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 32) \u2014 an extra headwind. Range-bound between \u20b9502 and \u20b9530. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
       "rank": 12
     },
     {
@@ -3498,7 +3498,7 @@
       "name": "Axis Bank",
       "sector": "Banking",
       "current_price": 1407.5,
-      "score": 34,
+      "score": 33,
       "reason": "Above 200 SMA"
     },
     {
@@ -3573,10 +3573,10 @@
     }
   ],
   "daily_brief": {
-    "generated_at": "2026-12-05T00:57:53.958198+05:30",
+    "generated_at": "2026-12-05T02:33:44.889171+05:30",
     "date": "2026-12-05",
     "source": "rules_engine_v4_news_fusion",
-    "headline": "BULL tape \u2014 3 ADDs, 0 cautious; 145 macro items in focus",
+    "headline": "BULL tape \u2014 3 ADDs, 0 cautious; 144 macro items in focus",
     "regime": {
       "label": "BULL",
       "breadth_pct": 72.9,
@@ -3586,8 +3586,8 @@
     },
     "macro_context": {
       "label": "NEUTRAL",
-      "score": -0.18,
-      "count": 145,
+      "score": -0.19,
+      "count": 144,
       "highlights": [
         {
           "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
@@ -3651,11 +3651,11 @@
         }
       ]
     },
-    "key_insight": "Broad-based strength with 73% of names above their 50-day average and median move +0.1% \u2014 the kind of tape where adding quality on 2-3% dips usually pays. Macro flow is neutral with 145 policy/global items in focus \u2014 factor this into position sizing. Sector dispersion is wide: Pharma leads at 51 while Electricals lags at 2 \u2014 a stock-picker's tape.",
+    "key_insight": "Broad-based strength with 73% of names above their 50-day average and median move +0.1% \u2014 the kind of tape where adding quality on 2-3% dips usually pays. Macro flow is neutral with 144 policy/global items in focus \u2014 factor this into position sizing. Sector dispersion is wide: Pharma leads at 51 while Electricals lags at 2 \u2014 a stock-picker's tape.",
     "narrative": [
       "Regime: BULL \u00b7 breadth 73% \u00b7 median momentum +0.1% \u00b7 ATR 2.5%",
       "Book: 3 ADD \u00b7 0 ACCUMULATE \u00b7 45 HOLD \u00b7 0 EXIT",
-      "Macro tone: NEUTRAL from 145 items across 11 sources",
+      "Macro tone: NEUTRAL from 144 items across 11 sources",
       "Strongest sector: Pharma (avg score 51)"
     ],
     "market_pulse": {
@@ -4242,10 +4242,10 @@
       },
       {
         "sector": "Banking",
-        "avg_score": 32.7,
+        "avg_score": 32.8,
         "count": 6,
         "trend": "down",
-        "news_count": 41,
+        "news_count": 40,
         "news_label": "BEARISH"
       },
       {
@@ -4463,11 +4463,11 @@
       }
     ],
     "news_stats": {
-      "total_items": 251,
+      "total_items": 252,
       "sources": 11,
-      "with_tickers": 33,
+      "with_tickers": 32,
       "bullish": 56,
-      "bearish": 51
+      "bearish": 53
     }
   }
 }
