@@ -1,0 +1,86 @@
+name: 🔔 Stock watch (after close)
+
+# Once per market day, after the 15:30 IST close: runs watch/stockwatch.py over
+# the owner's holdings and commits watch/state.json + watch/reports/ (including
+# reports/latest.md, which the daily chat check reads). Alerts only; it never
+# trades. Several crons because GitHub schedules are best-effort; the script is
+# idempotent per session, so later runs on the same day do nothing.
+#   10:40 UTC = 16:10 IST   main run
+#   11:05 UTC = 16:35 IST   retry before the 16:47 IST chat check
+#   12:50 UTC = 18:20 IST   late retry
+on:
+  schedule:
+    - cron: "40 10 * * 1-5"
+    - cron: "5 11 * * 1-5"
+    - cron: "50 12 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["watch/**", ".github/workflows/stock-watch.yml"]
+
+concurrency:
+  group: stock-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install (same known-good Yahoo stack as the daily pipeline)
+        run: |
+          python -m pip install --upgrade pip
+          pip install "yfinance>=0.2.54,<0.3" "curl_cffi>=0.7.0" "pandas>=2.1,<2.3" "numpy>=1.26,<2.1"
+
+      # Branch pushes only test the pipe on three sample stocks; nothing is saved.
+      - name: Test run (branch push)
+        if: github.event_name == 'push'
+        run: |
+          WATCH_HOLDINGS_CSV="$(cat watch/holdings.example.csv)" python watch/stockwatch.py --dry-run --weekly
+          echo "--- yahoo check"; python - <<'PY'
+          import sys; sys.path.insert(0, "watch")
+          import stockwatch as w
+          r = w.yahoo_batch(["RELIANCE", "TCS"])
+          print({k: (len(v), v[-1]) for k, v in r.items()})
+          PY
+
+      - name: Run watch
+        if: github.event_name != 'push'
+        env:
+          WATCH_HOLDINGS_CSV: ${{ secrets.WATCH_HOLDINGS_CSV }}
+        run: |
+          python watch/stockwatch.py | tee watch/last_output.txt
+
+      - name: Commit state and report
+        if: github.event_name != 'push'
+        run: |
+          git config --global user.name  "stockwatch-bot"
+          git config --global user.email "bot@stockwatch.local"
+          git add watch/state.json watch/reports
+          if git diff --staged --quiet; then
+            echo "Nothing new to commit"; exit 0
+          fi
+          git commit -m "🔔 stock watch — $(TZ='Asia/Kolkata' date '+%Y-%m-%d %H:%M IST')"
+          for i in 1 2 3 4; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep $((i * 10))
+          done
+          echo "push failed after 4 tries"; exit 1
+
+      - name: Summary
+        if: always() && github.event_name != 'push'
+        run: |
+          echo '## 🔔 Stock watch' >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          cat watch/reports/latest.md >> $GITHUB_STEP_SUMMARY 2>/dev/null || echo "no report" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
