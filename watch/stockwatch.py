@@ -328,16 +328,25 @@ def main(argv):
     if yahoo_ok:
         last = max(dt.date.fromisoformat(r[-1][0]) for r in yahoo.values())
         session = max(session, last)
-    if meta.get("last_session") == session.isoformat() and not dry:
+    # A session counts as done only once every holding had its close. A retry
+    # later the same day processes just the holdings that were still missing
+    # and adds their lines to the session's report.
+    retry = meta.get("last_session") == session.isoformat() and not dry
+    done = set(meta.get("session_done") or []) if retry else set()
+    if retry and all(s in done for s in syms):
         print(f"No new session since {session} (market closed or no fresh prices). Nothing to report.")
         return 0
 
-    failed, stale, changes, review_rows, unknown = [], [], [], [], []
+    failed, stale, unknown = [], [], []
+    changes = [tuple(c) for c in meta.get("session_changes", [])] if retry else []
+    review_rows = list(meta.get("session_review", [])) if retry else []
     counts = {}
     for h in holdings:
         sym = h["sym"]
         if not sym or sym == "?":
             unknown.append(h["name"])
+            continue
+        if sym in done:
             continue
         st = state["stocks"].setdefault(sym, {"closes": [], "high_close": None,
                                              "signal": None, "since": None, "source": None})
@@ -355,9 +364,13 @@ def main(argv):
                 st["closes"][-1][1] = q["price"]
             st["closes"] = st["closes"][-MAX_HISTORY:]
             st["source"] = "store"
-        else:
-            (stale if (yh or qmap.get(sym)) else failed).append(sym)
+        elif yh or qmap.get(sym):
+            stale.append(sym)  # no close for this session yet: retry later
             continue
+        else:
+            failed.append(sym)  # no price anywhere yet: also retried later
+            continue
+        done.add(sym)
 
         sig, why, events = evaluate(h, st, q, picks.get(sym), avoid.get(sym), news)
         st["high_close"] = max(st["high_close"] or 0, q["price"])
@@ -416,11 +429,13 @@ def main(argv):
     if not dry:
         meta.update(last_session=session.isoformat(),
                     last_run=dt.datetime.now(IST).isoformat(timespec="seconds"),
-                    history_source="yahoo" if yahoo_ok else "store")
+                    history_source="yahoo" if yahoo_ok else "store",
+                    session_done=sorted(done), session_changes=[list(c) for c in changes],
+                    session_review=review_rows)
         save_state(state)
         with open(os.path.join(REPORTS, f"{session}.md"), "w") as f:
             f.write(text + "\n" if text else "No changes.\n")
-        write_latest(session, text, "ok" if counts else "no prices")
+        write_latest(session, text, "ok" if done else "no prices")
     return 0
 
 
