@@ -332,6 +332,8 @@ def main(argv):
     # later the same day processes just the holdings that were still missing
     # and adds their lines to the session's report.
     retry = meta.get("last_session") == session.isoformat() and not dry
+    if retry and "session_done" not in meta:
+        meta["session_done"] = syms  # saved before retries existed: that run covered everyone
     done = set(meta.get("session_done") or []) if retry else set()
     if retry and all(s in done for s in syms):
         print(f"No new session since {session} (market closed or no fresh prices). Nothing to report.")
