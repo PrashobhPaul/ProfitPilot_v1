@@ -368,8 +368,7 @@ def main(argv):
             stale.append(sym)  # no close for this session yet: retry later
             continue
         else:
-            failed.append(sym)
-            done.add(sym)
+            failed.append(sym)  # no price anywhere yet: also retried later
             continue
         done.add(sym)
 
