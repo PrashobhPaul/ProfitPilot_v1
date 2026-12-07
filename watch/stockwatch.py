@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """
-InvestIQ portfolio watch — once per market day, after the 15:30 IST close.
+Stock watch over a sample portfolio — once per market day, after the 15:30 IST close.
 
-Covers EVERY holding (not just the ~48 stocks the InvestIQ store scores).
+Covers every holding in the portfolio (not just the ~48 stocks the InvestIQ store scores).
 Read-only: never trades, never sends messages. Runs in GitHub Actions
 (.github/workflows/stock-watch.yml) after each NSE close; writes
 reports/<session>.md and reports/latest.md for the daily chat check to read.
 
-Holdings come from the WATCH_HOLDINGS_CSV environment variable (an Actions
-secret, so share counts and buy prices never land in this public repo) and
-fall back to holdings.csv next to this script.
+The portfolio is sample_portfolio.csv next to this script (demo data). A
+WATCH_HOLDINGS_CSV environment variable, if set, replaces it.
 
 Data, in order of preference
   1. Yahoo daily history (1y) for every ticker, every run — yfinance when it
@@ -39,7 +38,7 @@ import sys
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-HOLDINGS = os.path.join(HERE, "holdings.csv")
+HOLDINGS = os.path.join(HERE, "sample_portfolio.csv")
 STATE = os.path.join(HERE, "state.json")
 REPORTS = os.path.join(HERE, "reports")
 STORE = "https://raw.githubusercontent.com/PrashobhPaul/safe-stock-system/main"
@@ -302,7 +301,7 @@ def main(argv):
     picks = {p["symbol"]: p for p in preds.get("top_picks", [])}
     avoid = {a["symbol"]: a for a in preds.get("avoid", [])}
     if not os.environ.get("WATCH_HOLDINGS_CSV", "").strip() and not os.path.exists(HOLDINGS):
-        msg = "No holdings configured (WATCH_HOLDINGS_CSV secret is empty), so nothing was checked."
+        msg = "No portfolio file found, so nothing was checked."
         print(msg)
         if not dry:
             write_latest(store_session, msg, "no holdings")
@@ -386,7 +385,7 @@ def main(argv):
     out = []
     head = "baseline" if first_run else "changes"
     if changes:
-        out.append(f"InvestIQ watch {session} — {len(changes)} {head}")
+        out.append(f"Stock watch {session} — {len(changes)} {head}")
         out += [line for _, line in sorted(changes, key=lambda x: x[0])]
     is_week_end = session.weekday() == 4 or not is_trading_day(session + dt.timedelta(days=1)) and \
         not is_trading_day(session + dt.timedelta(days=2))

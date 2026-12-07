@@ -1,7 +1,7 @@
 name: 🔔 Stock watch (after close)
 
 # Once per market day, after the 15:30 IST close: runs watch/stockwatch.py over
-# the owner's holdings and commits watch/state.json + watch/reports/ (including
+# the sample portfolio in watch/sample_portfolio.csv and commits watch/state.json + watch/reports/ (including
 # reports/latest.md, which the daily chat check reads). Alerts only; it never
 # trades. Several crons because GitHub schedules are best-effort; the script is
 # idempotent per session, so later runs on the same day do nothing.
@@ -42,11 +42,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install "yfinance>=0.2.54,<0.3" "curl_cffi>=0.7.0" "pandas>=2.1,<2.3" "numpy>=1.26,<2.1"
 
-      # Branch pushes only test the pipe on three sample stocks; nothing is saved.
+      # Branch pushes only test the pipe; nothing is saved.
       - name: Test run (branch push)
         if: github.event_name == 'push'
         run: |
-          WATCH_HOLDINGS_CSV="$(cat watch/holdings.example.csv)" python watch/stockwatch.py --dry-run --weekly
+          python watch/stockwatch.py --dry-run --weekly
           echo "--- yahoo check"; python - <<'PY'
           import sys; sys.path.insert(0, "watch")
           import stockwatch as w
@@ -56,8 +56,6 @@ jobs:
 
       - name: Run watch
         if: github.event_name != 'push'
-        env:
-          WATCH_HOLDINGS_CSV: ${{ secrets.WATCH_HOLDINGS_CSV }}
         run: |
           python watch/stockwatch.py | tee watch/last_output.txt
 
