@@ -1,8 +1,13 @@
-Session: 2026-12-16
-Generated: 2026-12-17T01:32:04+05:30
+Session: 2026-12-17
+Generated: 2026-12-17T22:24:33+05:30
 Status: ok
 
-Stock watch 2026-12-16 — 3 changes
-- Eternal (Zomato): BOOK_PROFIT (was HOLD) — at 52-week high with RSI 75, up 73%
-- GAIL (India): moved -7.1% today to ₹186.65
-- Swiggy: moved +5.8% today to ₹216.02
+Stock watch 2026-12-17 — 8 changes
+- Tata Invest. Corpn.: BROKEN (was HOLD) — -21% down and below falling 200-day average
+- JBM Auto: BROKEN (was HOLD) — -22% down and below falling 200-day average
+- Eternal (Zomato): new 52-week closing high ₹412.35
+- HDFC Bank: negative news: "HDFC Bank shares slips as ESG Rating disclosed, stock hovers near ₹874"
+- Poonawalla Fincorp: new 52-week closing high ₹536.15
+- Reliance Industries: negative news: "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor in"
+- BLS Internatl. Serv.: moved +12.9% today to ₹280.50
+- EaseMyTrip: moved +7.5% today to ₹6.28
