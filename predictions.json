@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T23:16:20.378834+05:30",
-  "market_date": "2026-12-18",
+  "generated_at": "2026-12-19T12:52:24.656490+05:30",
+  "market_date": "2026-12-19",
   "analysis_version": "5.0-rules+news+forecast+narrative",
   "engine": "rules_engine_v5_news_fusion",
   "stocks_analyzed": 48,
   "regime": {
     "label": "BULL",
     "breadth_pct": 70.8,
-    "momentum_pct": 0.53,
-    "volatility": 2.12,
+    "momentum_pct": 0.38,
+    "volatility": 2.15,
     "notes": "48 stocks analyzed"
   },
   "indices": {
@@ -39,9 +39,9 @@
     }
   },
   "market_breadth": {
-    "advances": 2260,
-    "declines": 875,
-    "unchanged": 364,
+    "advances": 1968,
+    "declines": 1020,
+    "unchanged": 510,
     "new_52w_high": 0,
     "new_52w_low": 0
   },
@@ -73,7 +73,7 @@
           "rsi": 71.7,
           "macd_signal": "Bullish",
           "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 3.33,
+          "volume_ratio": 3.05,
           "week52_pct": 0.2,
           "bb_position": 1.17,
           "adx": null
@@ -84,7 +84,7 @@
           "RSI strong (71.7)",
           "MACD bullish",
           "MACD histogram expanding",
-          "Volume surge 3.3x"
+          "Volume surge 3.0x"
         ],
         "trade_plan": {
           "category": "short",
@@ -162,12 +162,129 @@
             "primary_risk": "News-driven spike may fade without volume confirmation"
           }
         },
-        "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.3x volume \u2014 buyers mean business. Volume at 3.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+        "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.0x volume \u2014 buyers mean business. Volume at 3.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
         "rank": 1
       },
       {
+        "symbol": "LT",
+        "score": 65,
+        "signal": "BUY",
+        "confidence": "HIGH",
+        "current_price": 4324.8,
+        "change_pct": 0.81,
+        "change": 34.8,
+        "target_price": 4508.56,
+        "stop_loss": 4065.31,
+        "risk_reward": 0.8,
+        "holding_category": "short",
+        "sector": "Infrastructure",
+        "penalty": 0,
+        "scores": {
+          "trend": 22,
+          "momentum": 21,
+          "volume": 6,
+          "breakout": 5,
+          "price_action": 7
+        },
+        "indicators": {
+          "rsi": 64.3,
+          "macd_signal": "Bullish",
+          "sma_alignment": "Full Bull (>20>50>200)",
+          "volume_ratio": 1.13,
+          "week52_pct": 1.6,
+          "bb_position": 1.06,
+          "adx": null
+        },
+        "reasons": [
+          "Full bullish SMA alignment",
+          "EMA 12/26 bullish",
+          "RSI ideal zone (64.3)",
+          "MACD bullish",
+          "MACD histogram expanding",
+          "OBV trending up"
+        ],
+        "trade_plan": {
+          "category": "short",
+          "cat_score": 11,
+          "atr": 65.63,
+          "atr_pct": 1.52,
+          "entry": {
+            "ideal_price": 4306.42,
+            "limit_order": 4303.41,
+            "acceptable_max": 4337.77,
+            "entry_window": "09:15\u201309:45 AM IST",
+            "order_strategy": "Place limit order before 9:14 AM",
+            "note": "Prev close \u20b94,324.80 | Dip ~\u20b918.38"
+          },
+          "exit": {
+            "target_conservative": 4442.93,
+            "target_ideal": 4508.56,
+            "target_stretch": 4587.31,
+            "upside_conservative": 3.2,
+            "upside_ideal": 4.7,
+            "upside_stretch": 6.5,
+            "hold_min_days": 5,
+            "hold_max_days": 15,
+            "hold_duration": "5\u201315 trading days",
+            "sell_trigger": "Exit when RSI > 72 or price hits \u20b94,508.56",
+            "hold_note": "Review daily"
+          }
+        },
+        "name": "Larsen & Toubro",
+        "verdict": "BUY",
+        "forecasts": {
+          "1d": {
+            "label": "Tomorrow",
+            "days": 1,
+            "bias": "Bullish",
+            "confidence": "High",
+            "composite": 75.8,
+            "price_band": {
+              "low": 4291.98,
+              "mid": 4364.18,
+              "high": 4436.37,
+              "move_pct_mid": 0.91
+            },
+            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1w": {
+            "label": "1 Week",
+            "days": 5,
+            "bias": "Bullish",
+            "confidence": "High",
+            "composite": 72.2,
+            "price_band": {
+              "low": 4251.42,
+              "mid": 4412.85,
+              "high": 4574.28,
+              "move_pct_mid": 2.04
+            },
+            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1m": {
+            "label": "1 Month",
+            "days": 21,
+            "bias": "Bullish",
+            "confidence": "High",
+            "composite": 68.6,
+            "price_band": {
+              "low": 4174.42,
+              "mid": 4505.25,
+              "high": 4836.08,
+              "move_pct_mid": 4.17
+            },
+            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          }
+        },
+        "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. Full bullish alignment. 20 above 50, 50 above 200, price above everything. This is what institutional buying looks like on a chart. Momentum is picking up nicely \u2014 RSI at 64 has room to run before hitting overbought territory. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Infrastructure is lagging the broader tape (score 38) \u2014 an extra headwind. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,338 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+        "rank": 2
+      },
+      {
         "symbol": "CIPLA",
-        "score": 62,
+        "score": 60,
         "signal": "BUY",
         "confidence": "MEDIUM",
         "current_price": 1589.5,
@@ -182,7 +299,7 @@
         "scores": {
           "trend": 22,
           "momentum": 9,
-          "volume": 14,
+          "volume": 12,
           "breakout": 10,
           "price_action": 9
         },
@@ -190,7 +307,7 @@
           "rsi": 78.9,
           "macd_signal": "Bullish",
           "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 3.97,
+          "volume_ratio": 2.28,
           "week52_pct": 0.3,
           "bb_position": 1.14,
           "adx": null
@@ -200,7 +317,7 @@
           "EMA 12/26 bullish",
           "MACD bullish",
           "MACD histogram expanding",
-          "Volume surge 4.0x",
+          "High volume 2.3x",
           "OBV trending up"
         ],
         "trade_plan": {
@@ -238,7 +355,7 @@
             "days": 1,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 78.8,
+            "composite": 76.8,
             "price_band": {
               "low": 1572.42,
               "mid": 1610.0,
@@ -253,7 +370,7 @@
             "days": 5,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 72.8,
+            "composite": 70.8,
             "price_band": {
               "low": 1551.31,
               "mid": 1635.33,
@@ -268,7 +385,7 @@
             "days": 21,
             "bias": "Mildly Bullish",
             "confidence": "High",
-            "composite": 67.4,
+            "composite": 65.4,
             "price_band": {
               "low": 1456.44,
               "mid": 1628.64,
@@ -279,130 +396,13 @@
             "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
           }
         },
-        "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 4.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
-        "rank": 3
-      },
-      {
-        "symbol": "LT",
-        "score": 67,
-        "signal": "BUY",
-        "confidence": "HIGH",
-        "current_price": 4324.8,
-        "change_pct": 0.81,
-        "change": 34.8,
-        "target_price": 4685.76,
-        "stop_loss": 4065.31,
-        "risk_reward": 1.5,
-        "holding_category": "short",
-        "sector": "Infrastructure",
-        "penalty": 0,
-        "scores": {
-          "trend": 22,
-          "momentum": 21,
-          "volume": 8,
-          "breakout": 5,
-          "price_action": 7
-        },
-        "indicators": {
-          "rsi": 64.3,
-          "macd_signal": "Bullish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 1.31,
-          "week52_pct": 1.6,
-          "bb_position": 1.06,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI ideal zone (64.3)",
-          "MACD bullish",
-          "MACD histogram expanding",
-          "OBV trending up"
-        ],
-        "trade_plan": {
-          "category": "medium",
-          "cat_score": 12,
-          "atr": 65.63,
-          "atr_pct": 1.52,
-          "entry": {
-            "ideal_price": 4291.99,
-            "limit_order": 4288.99,
-            "acceptable_max": 4346.42,
-            "entry_window": "09:15\u201309:45 AM IST",
-            "order_strategy": "Patient limit order",
-            "note": "Prev close \u20b94,324.80 | Dip ~\u20b932.81"
-          },
-          "exit": {
-            "target_conservative": 4554.5,
-            "target_ideal": 4685.76,
-            "target_stretch": 4849.83,
-            "upside_conservative": 6.1,
-            "upside_ideal": 9.2,
-            "upside_stretch": 13.0,
-            "hold_min_days": 30,
-            "hold_max_days": 90,
-            "hold_duration": "5\u201315 trading days",
-            "sell_trigger": "Exit on weekly MACD bearish cross or \u20b94,685.76",
-            "hold_note": "Review weekly"
-          }
-        },
-        "name": "Larsen & Toubro",
-        "verdict": "BUY",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 77.8,
-            "price_band": {
-              "low": 4291.98,
-              "mid": 4364.18,
-              "high": 4436.37,
-              "move_pct_mid": 0.91
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 74.2,
-            "price_band": {
-              "low": 4251.42,
-              "mid": 4412.85,
-              "high": 4574.28,
-              "move_pct_mid": 2.04
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 70.6,
-            "price_band": {
-              "low": 4174.42,
-              "mid": 4505.25,
-              "high": 4836.08,
-              "move_pct_mid": 4.17
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          }
-        },
-        "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. The trend is about as clean as it gets \u2014 all moving averages stacked bullishly with price leading the parade. The momentum profile is constructive. RSI at 64 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,346 \u2014 let the trend work. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+        "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
         "rank": 3
       },
       {
         "symbol": "INDUSINDBK",
-        "score": 52,
-        "signal": "WATCH",
+        "score": 57,
+        "signal": "BUY",
         "confidence": "MEDIUM",
         "current_price": 1015.45,
         "change_pct": 3.02,
@@ -416,7 +416,7 @@
         "scores": {
           "trend": 14,
           "momentum": 15,
-          "volume": 12,
+          "volume": 10,
           "breakout": 10,
           "price_action": 7
         },
@@ -424,7 +424,7 @@
           "rsi": 65.6,
           "macd_signal": "Bullish",
           "sma_alignment": "Above 200 SMA",
-          "volume_ratio": 2.32,
+          "volume_ratio": 1.6,
           "week52_pct": 5.8,
           "bb_position": 1.01,
           "adx": null
@@ -435,7 +435,7 @@
           "RSI strong (65.6)",
           "MACD bullish",
           "MACD histogram expanding",
-          "High volume 2.3x"
+          "Above avg vol 1.6x"
         ],
         "trade_plan": {
           "category": "short",
@@ -465,56 +465,294 @@
           }
         },
         "name": "IndusInd Bank",
-        "verdict": "HOLD",
+        "verdict": "BUY",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
             "days": 1,
-            "bias": "Mildly Bullish",
-            "confidence": "Low",
-            "composite": 56.8,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 72.3,
             "price_band": {
-              "low": 991.82,
-              "mid": 1022.4,
-              "high": 1052.98,
-              "move_pct_mid": 0.68
+              "low": 1001.55,
+              "mid": 1032.13,
+              "high": 1062.71,
+              "move_pct_mid": 1.64
             },
-            "catalyst": "Heavy volume today (2.3x avg) with above 200 sma",
-            "primary_risk": "Gap risk at open; size positions accordingly"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1w": {
             "label": "1 Week",
             "days": 5,
             "bias": "Mildly Bullish",
-            "confidence": "Low",
-            "composite": 55.6,
+            "confidence": "Medium",
+            "composite": 66.9,
             "price_band": {
               "low": 962.61,
               "mid": 1030.99,
               "high": 1099.37,
               "move_pct_mid": 1.53
             },
-            "catalyst": "Range-bound week; Above 200 SMA bias",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1m": {
             "label": "1 Month",
             "days": 21,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 53.8,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 61.9,
             "price_band": {
-              "low": 875.31,
-              "mid": 1015.45,
-              "high": 1155.59,
-              "move_pct_mid": 0.0
+              "low": 907.16,
+              "mid": 1047.3,
+              "high": 1187.43,
+              "move_pct_mid": 3.14
             },
-            "catalyst": "Consolidation phase in BULL regime",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           }
         },
-        "narrative": "INDUSINDBK scores 52/100 on our engine. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Above \u20b91,015, the setup stays alive. \u20b91,040 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Mildly Bullish \u2192 Neutral.",
+        "narrative": "The newsflow around INDUSINDBK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Above-average volume (1.6x) adds weight to the move. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Continuation likely above \u20b91,040 with volume expansion. Verdict: BUY. Entry zone near \u20b91,018 \u2014 speed matters. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
         "rank": 4
+      },
+      {
+        "symbol": "KOTAKBANK",
+        "score": 53,
+        "signal": "WATCH",
+        "confidence": "MEDIUM",
+        "current_price": 518.9,
+        "change_pct": 0.37,
+        "change": 1.9,
+        "target_price": 552.12,
+        "stop_loss": 487.77,
+        "risk_reward": 1.2,
+        "holding_category": "short",
+        "sector": "Banking",
+        "penalty": 0,
+        "scores": {
+          "trend": 18,
+          "momentum": 16,
+          "volume": 4,
+          "breakout": 3,
+          "price_action": 5
+        },
+        "indicators": {
+          "rsi": 62.5,
+          "macd_signal": "Bearish",
+          "sma_alignment": "Full Bull (>20>50>200)",
+          "volume_ratio": 0.68,
+          "week52_pct": 3.4,
+          "bb_position": 0.62,
+          "adx": null
+        },
+        "reasons": [
+          "Full bullish SMA alignment",
+          "EMA 12/26 bullish",
+          "RSI ideal zone (62.5)",
+          "MACD histogram expanding",
+          "OBV trending up"
+        ],
+        "trade_plan": {
+          "category": "short",
+          "cat_score": 9,
+          "atr": 11.86,
+          "atr_pct": 2.29,
+          "entry": {
+            "ideal_price": 515.58,
+            "limit_order": 515.22,
+            "acceptable_max": 520.46,
+            "entry_window": "09:15\u201309:45 AM IST",
+            "order_strategy": "Place limit order before 9:14 AM",
+            "note": "Prev close \u20b9518.90 | Dip ~\u20b93.32"
+          },
+          "exit": {
+            "target_conservative": 540.26,
+            "target_ideal": 552.12,
+            "target_stretch": 566.36,
+            "upside_conservative": 4.8,
+            "upside_ideal": 7.1,
+            "upside_stretch": 9.8,
+            "hold_min_days": 5,
+            "hold_max_days": 15,
+            "hold_duration": "5\u201315 trading days",
+            "sell_trigger": "Exit when RSI > 72 or price hits \u20b9552.12",
+            "hold_note": "Review daily"
+          }
+        },
+        "name": "Kotak Mahindra Bank",
+        "verdict": "HOLD",
+        "forecasts": {
+          "1d": {
+            "label": "Tomorrow",
+            "days": 1,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 68.3,
+            "price_band": {
+              "low": 512.97,
+              "mid": 526.02,
+              "high": 539.06,
+              "move_pct_mid": 1.37
+            },
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1w": {
+            "label": "1 Week",
+            "days": 5,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 62.9,
+            "price_band": {
+              "low": 496.36,
+              "mid": 525.53,
+              "high": 554.7,
+              "move_pct_mid": 1.28
+            },
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          },
+          "1m": {
+            "label": "1 Month",
+            "days": 21,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 57.9,
+            "price_band": {
+              "low": 472.7,
+              "mid": 532.49,
+              "high": 592.27,
+              "move_pct_mid": 2.62
+            },
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
+          }
+        },
+        "narrative": "The newsflow around KOTAKBANK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 62 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: sustains above \u20b9519 and pushes towards \u20b9555 as trend followers pile in. Bear case: a slip below \u20b9496 triggers trailing stops and dents the short-term thesis. A push through \u20b9531 triggers the next wave of buying. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
+        "rank": 5
+      }
+    ]
+  },
+  "medium_term": {
+    "label": "Medium Term (4\u201312 weeks)",
+    "picks": [
+      {
+        "symbol": "APOLLOHOSP",
+        "score": 52,
+        "signal": "WATCH",
+        "confidence": "MEDIUM",
+        "current_price": 9575.5,
+        "change_pct": 0.1,
+        "change": 9.5,
+        "target_price": 13884.48,
+        "stop_loss": 9000.97,
+        "risk_reward": 7.7,
+        "holding_category": "medium",
+        "sector": "Healthcare",
+        "penalty": 0,
+        "scores": {
+          "trend": 22,
+          "momentum": 5,
+          "volume": 4,
+          "breakout": 5,
+          "price_action": 8
+        },
+        "indicators": {
+          "rsi": 74.4,
+          "macd_signal": "Bullish",
+          "sma_alignment": "Full Bull (>20>50>200)",
+          "volume_ratio": 0.66,
+          "week52_pct": 1.0,
+          "bb_position": 0.87,
+          "adx": null
+        },
+        "reasons": [
+          "Full bullish SMA alignment",
+          "EMA 12/26 bullish",
+          "MACD bullish",
+          "OBV trending up",
+          "Near upper BB",
+          "Near 52W high (1.0%)"
+        ],
+        "trade_plan": {
+          "category": "long",
+          "cat_score": 10,
+          "atr": 167.11,
+          "atr_pct": 1.75,
+          "entry": {
+            "ideal_price": 9450.17,
+            "limit_order": 9443.55,
+            "acceptable_max": 9671.25,
+            "entry_window": "09:15\u201310:15 AM IST",
+            "order_strategy": "GTC limit \u2014 no urgency",
+            "note": "Prev close \u20b99,575.50 | Dip ~\u20b9125.33"
+          },
+          "exit": {
+            "target_conservative": 11969.38,
+            "target_ideal": 13884.48,
+            "target_stretch": 15799.57,
+            "upside_conservative": 26.7,
+            "upside_ideal": 46.9,
+            "upside_stretch": 67.2,
+            "hold_min_days": 180,
+            "hold_max_days": 540,
+            "hold_duration": "4\u201312 weeks",
+            "sell_trigger": "Exit if fundamentals deteriorate or \u20b913,884.48 hit",
+            "hold_note": "Review monthly"
+          }
+        },
+        "name": "Apollo Hospitals",
+        "verdict": "HOLD",
+        "forecasts": {
+          "1d": {
+            "label": "Tomorrow",
+            "days": 1,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 68.8,
+            "price_band": {
+              "low": 9491.94,
+              "mid": 9675.77,
+              "high": 9859.59,
+              "move_pct_mid": 1.05
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          },
+          "1w": {
+            "label": "1 Week",
+            "days": 5,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 62.8,
+            "price_band": {
+              "low": 9257.88,
+              "mid": 9668.92,
+              "high": 10079.95,
+              "move_pct_mid": 0.98
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          },
+          "1m": {
+            "label": "1 Month",
+            "days": 21,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 57.4,
+            "price_band": {
+              "low": 8924.57,
+              "mid": 9766.95,
+              "high": 10609.32,
+              "move_pct_mid": 2.0
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          }
+        },
+        "narrative": "Overbought on declining volume \u2014 a classic combination for a pullback or at minimum a breather. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Buyers are in control (RSI 74), but the stock is getting ahead of itself. Best entries come after a pause. Newsflow is positive \u2014 1 item in the last 48 hours \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b99,576 and pushes towards \u20b910,080 as trend followers pile in. Bear case: a slip below \u20b99,258 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b99,805 with volume expansion. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
+        "rank": 1
       },
       {
         "symbol": "PERSISTENT",
@@ -527,7 +765,7 @@
         "target_price": 9322.05,
         "stop_loss": 6043.26,
         "risk_reward": 7.8,
-        "holding_category": "short",
+        "holding_category": "medium",
         "sector": "IT",
         "penalty": 0,
         "scores": {
@@ -563,7 +801,7 @@
             "ideal_price": 6297.59,
             "limit_order": 6293.18,
             "acceptable_max": 6493.29,
-            "entry_window": "09:15\u201309:45 AM IST",
+            "entry_window": "09:15\u201310:15 AM IST",
             "order_strategy": "GTC limit \u2014 no urgency",
             "note": "Prev close \u20b96,429.00 | Dip ~\u20b9131.41"
           },
@@ -576,7 +814,7 @@
             "upside_stretch": 68.4,
             "hold_min_days": 180,
             "hold_max_days": 540,
-            "hold_duration": "5\u201315 trading days",
+            "hold_duration": "4\u201312 weeks",
             "sell_trigger": "Exit if fundamentals deteriorate or \u20b99,322.05 hit",
             "hold_note": "Review monthly"
           }
@@ -630,246 +868,7 @@
             "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
           }
         },
-        "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 50 sits in no-man's land. The stock is waiting for a trigger. News sentiment is cautious across 2 recent items \u2014 'Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 29) \u2014 an extra headwind. Needs to resolve \u20b96,236\u2013\u20b96,583 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-        "rank": 5
-      }
-    ]
-  },
-  "medium_term": {
-    "label": "Medium Term (4\u201312 weeks)",
-    "picks": [
-      {
-        "symbol": "LT",
-        "score": 67,
-        "signal": "BUY",
-        "confidence": "HIGH",
-        "current_price": 4324.8,
-        "change_pct": 0.81,
-        "change": 34.8,
-        "target_price": 4685.76,
-        "stop_loss": 4065.31,
-        "risk_reward": 1.5,
-        "holding_category": "medium",
-        "sector": "Infrastructure",
-        "penalty": 0,
-        "scores": {
-          "trend": 22,
-          "momentum": 21,
-          "volume": 8,
-          "breakout": 5,
-          "price_action": 7
-        },
-        "indicators": {
-          "rsi": 64.3,
-          "macd_signal": "Bullish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 1.31,
-          "week52_pct": 1.6,
-          "bb_position": 1.06,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI ideal zone (64.3)",
-          "MACD bullish",
-          "MACD histogram expanding",
-          "OBV trending up"
-        ],
-        "trade_plan": {
-          "category": "medium",
-          "cat_score": 12,
-          "atr": 65.63,
-          "atr_pct": 1.52,
-          "entry": {
-            "ideal_price": 4291.99,
-            "limit_order": 4288.99,
-            "acceptable_max": 4346.42,
-            "entry_window": "09:15\u201309:45 AM IST",
-            "order_strategy": "Patient limit order",
-            "note": "Prev close \u20b94,324.80 | Dip ~\u20b932.81"
-          },
-          "exit": {
-            "target_conservative": 4554.5,
-            "target_ideal": 4685.76,
-            "target_stretch": 4849.83,
-            "upside_conservative": 6.1,
-            "upside_ideal": 9.2,
-            "upside_stretch": 13.0,
-            "hold_min_days": 30,
-            "hold_max_days": 90,
-            "hold_duration": "5\u201315 trading days",
-            "sell_trigger": "Exit on weekly MACD bearish cross or \u20b94,685.76",
-            "hold_note": "Review weekly"
-          }
-        },
-        "name": "Larsen & Toubro",
-        "verdict": "BUY",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 77.8,
-            "price_band": {
-              "low": 4291.98,
-              "mid": 4364.18,
-              "high": 4436.37,
-              "move_pct_mid": 0.91
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 74.2,
-            "price_band": {
-              "low": 4251.42,
-              "mid": 4412.85,
-              "high": 4574.28,
-              "move_pct_mid": 2.04
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Bullish",
-            "confidence": "High",
-            "composite": 70.6,
-            "price_band": {
-              "low": 4174.42,
-              "mid": 4505.25,
-              "high": 4836.08,
-              "move_pct_mid": 4.17
-            },
-            "catalyst": "News flow: L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Shoul",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          }
-        },
-        "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. The trend is about as clean as it gets \u2014 all moving averages stacked bullishly with price leading the parade. The momentum profile is constructive. RSI at 64 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,346 \u2014 let the trend work. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
-        "rank": 2
-      },
-      {
-        "symbol": "KOTAKBANK",
-        "score": 49,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 520.85,
-        "change_pct": 0.38,
-        "change": 1.95,
-        "target_price": 552.53,
-        "stop_loss": 489.6,
-        "risk_reward": 1.1,
-        "holding_category": "medium",
-        "sector": "Banking",
-        "penalty": 0,
-        "scores": {
-          "trend": 18,
-          "momentum": 16,
-          "volume": 6,
-          "breakout": 3,
-          "price_action": 6
-        },
-        "indicators": {
-          "rsi": 57.0,
-          "macd_signal": "Bearish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 1.1,
-          "week52_pct": 3.0,
-          "bb_position": 0.67,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI ideal zone (57.0)",
-          "MACD histogram expanding",
-          "OBV trending up",
-          "Near 52W high (3.0%)"
-        ],
-        "trade_plan": {
-          "category": "short",
-          "cat_score": 9,
-          "atr": 11.31,
-          "atr_pct": 2.17,
-          "entry": {
-            "ideal_price": 517.68,
-            "limit_order": 517.32,
-            "acceptable_max": 522.41,
-            "entry_window": "09:15\u201310:15 AM IST",
-            "order_strategy": "Place limit order before 9:14 AM",
-            "note": "Prev close \u20b9520.85 | Dip ~\u20b93.17"
-          },
-          "exit": {
-            "target_conservative": 541.22,
-            "target_ideal": 552.53,
-            "target_stretch": 566.11,
-            "upside_conservative": 4.5,
-            "upside_ideal": 6.7,
-            "upside_stretch": 9.4,
-            "hold_min_days": 5,
-            "hold_max_days": 15,
-            "hold_duration": "4\u201312 weeks",
-            "sell_trigger": "Exit when RSI > 72 or price hits \u20b9552.53",
-            "hold_note": "Review daily"
-          }
-        },
-        "name": "Kotak Mahindra Bank",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 53.8,
-            "price_band": {
-              "low": 508.41,
-              "mid": 520.85,
-              "high": 533.29,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Full Bull (>20>50>200) setup, score 49/100",
-            "primary_risk": "Gap risk at open; size positions accordingly"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 52.6,
-            "price_band": {
-              "low": 493.03,
-              "mid": 520.85,
-              "high": 548.67,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 50.8,
-            "price_band": {
-              "low": 463.84,
-              "mid": 520.85,
-              "high": 577.86,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Consolidation phase in BULL regime",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-          }
-        },
-        "narrative": "KOTAKBANK scores 49/100 on our engine. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 57 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Needs to resolve \u20b9505\u2013\u20b9533 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+        "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 50 sits in no-man's land. The stock is waiting for a trigger. News sentiment is cautious across 2 recent items \u2014 'Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 28) \u2014 an extra headwind. Needs to resolve \u20b96,236\u2013\u20b96,583 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
         "rank": 2
       },
       {
@@ -897,7 +896,7 @@
           "rsi": 75.7,
           "macd_signal": "Bullish",
           "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 0.39,
+          "volume_ratio": 0.32,
           "week52_pct": 0.0,
           "bb_position": 0.87,
           "adx": null
@@ -986,74 +985,74 @@
             "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
           }
         },
-        "narrative": "Volume isn't backing this advance. That's a yellow flag \u2014 real breakouts come with participation. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Buyers are in control (RSI 76), but the stock is getting ahead of itself. Best entries come after a pause. Volume is thin (0.4x) \u2014 take any move with a pinch of salt. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 29) \u2014 an extra headwind. Range-bound between \u20b92,260 and \u20b92,386. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+        "narrative": "Volume isn't backing this advance. That's a yellow flag \u2014 real breakouts come with participation. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Buyers are in control (RSI 76), but the stock is getting ahead of itself. Best entries come after a pause. Volume is thin (0.3x) \u2014 take any move with a pinch of salt. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 28) \u2014 an extra headwind. Range-bound between \u20b92,260 and \u20b92,386. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
         "rank": 3
       },
       {
-        "symbol": "JSWSTEEL",
-        "score": 48,
+        "symbol": "DRREDDY",
+        "score": 46,
         "signal": "WATCH",
         "confidence": "MEDIUM",
-        "current_price": 1325.4,
-        "change_pct": 0.99,
-        "change": 13.0,
-        "target_price": 1921.83,
-        "stop_loss": 1245.88,
-        "risk_reward": 7.7,
+        "current_price": 1395.1,
+        "change_pct": 1.76,
+        "change": 24.1,
+        "target_price": 2022.89,
+        "stop_loss": 1311.39,
+        "risk_reward": 7.8,
         "holding_category": "medium",
-        "sector": "Metals",
+        "sector": "Pharma",
         "penalty": 0,
         "scores": {
           "trend": 22,
-          "momentum": 12,
-          "volume": 6,
-          "breakout": 3,
-          "price_action": 5
+          "momentum": 16,
+          "volume": 4,
+          "breakout": 0,
+          "price_action": 4
         },
         "indicators": {
-          "rsi": 47.9,
+          "rsi": 52.3,
           "macd_signal": "Bearish",
           "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 1.02,
-          "week52_pct": 3.3,
-          "bb_position": 0.56,
+          "volume_ratio": 0.68,
+          "week52_pct": 3.9,
+          "bb_position": 0.51,
           "adx": null
         },
         "reasons": [
           "Full bullish SMA alignment",
           "EMA 12/26 bullish",
-          "RSI building (47.9)",
+          "RSI ideal zone (52.3)",
           "MACD histogram expanding",
           "OBV trending up"
         ],
         "trade_plan": {
           "category": "long",
           "cat_score": 12,
-          "atr": 25.99,
-          "atr_pct": 1.96,
+          "atr": 34.86,
+          "atr_pct": 2.5,
           "entry": {
-            "ideal_price": 1305.91,
-            "limit_order": 1305.0,
-            "acceptable_max": 1338.65,
+            "ideal_price": 1368.95,
+            "limit_order": 1367.99,
+            "acceptable_max": 1409.05,
             "entry_window": "09:15\u201310:15 AM IST",
             "order_strategy": "GTC limit \u2014 no urgency",
-            "note": "Prev close \u20b91,325.40 | Dip ~\u20b919.49"
+            "note": "Prev close \u20b91,395.10 | Dip ~\u20b926.15"
           },
           "exit": {
-            "target_conservative": 1656.75,
-            "target_ideal": 1921.83,
-            "target_stretch": 2186.91,
-            "upside_conservative": 26.9,
-            "upside_ideal": 47.2,
-            "upside_stretch": 67.5,
+            "target_conservative": 1743.87,
+            "target_ideal": 2022.89,
+            "target_stretch": 2301.91,
+            "upside_conservative": 27.4,
+            "upside_ideal": 47.8,
+            "upside_stretch": 68.2,
             "hold_min_days": 180,
             "hold_max_days": 540,
             "hold_duration": "4\u201312 weeks",
-            "sell_trigger": "Exit if fundamentals deteriorate or \u20b91,921.83 hit",
+            "sell_trigger": "Exit if fundamentals deteriorate or \u20b92,022.89 hit",
             "hold_note": "Review monthly"
           }
         },
-        "name": "JSW Steel",
+        "name": "Dr. Reddy's",
         "verdict": "HOLD",
         "forecasts": {
           "1d": {
@@ -1061,14 +1060,14 @@
             "days": 1,
             "bias": "Neutral",
             "confidence": "Low",
-            "composite": 52.8,
+            "composite": 50.8,
             "price_band": {
-              "low": 1296.81,
-              "mid": 1325.4,
-              "high": 1353.99,
+              "low": 1356.75,
+              "mid": 1395.1,
+              "high": 1433.45,
               "move_pct_mid": 0.0
             },
-            "catalyst": "Full Bull (>20>50>200) setup, score 48/100",
+            "catalyst": "Full Bull (>20>50>200) setup, score 46/100",
             "primary_risk": "Gap risk at open; size positions accordingly"
           },
           "1w": {
@@ -1076,11 +1075,11 @@
             "days": 5,
             "bias": "Neutral",
             "confidence": "Low",
-            "composite": 51.6,
+            "composite": 49.6,
             "price_band": {
-              "low": 1261.47,
-              "mid": 1325.4,
-              "high": 1389.33,
+              "low": 1309.36,
+              "mid": 1395.1,
+              "high": 1480.84,
               "move_pct_mid": 0.0
             },
             "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
@@ -1091,142 +1090,20 @@
             "days": 21,
             "bias": "Neutral",
             "confidence": "Low",
-            "composite": 49.8,
+            "composite": 47.8,
             "price_band": {
-              "low": 1194.39,
-              "mid": 1325.4,
-              "high": 1456.41,
+              "low": 1219.38,
+              "mid": 1395.1,
+              "high": 1570.82,
               "move_pct_mid": 0.0
             },
             "catalyst": "Consolidation phase in BULL regime",
             "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
           }
         },
-        "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 48. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Metals is lagging the broader tape (score 27) \u2014 an extra headwind. Needs to resolve \u20b91,286\u2013\u20b91,357 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+        "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 52 sits in no-man's land. The stock is waiting for a trigger. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Range-bound between \u20b91,353 and \u20b91,429. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
         "rank": 4
       },
-      {
-        "symbol": "APOLLOHOSP",
-        "score": 48,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 9628.0,
-        "change_pct": 0.55,
-        "change": 52.5,
-        "target_price": 13960.6,
-        "stop_loss": 9050.32,
-        "risk_reward": 7.7,
-        "holding_category": "medium",
-        "sector": "Healthcare",
-        "penalty": 10,
-        "scores": {
-          "trend": 22,
-          "momentum": 9,
-          "volume": 6,
-          "breakout": 5,
-          "price_action": 8
-        },
-        "indicators": {
-          "rsi": 78.6,
-          "macd_signal": "Bullish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 0.97,
-          "week52_pct": 0.9,
-          "bb_position": 0.95,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "MACD bullish",
-          "MACD histogram expanding",
-          "OBV trending up",
-          "Near upper BB"
-        ],
-        "trade_plan": {
-          "category": "long",
-          "cat_score": 10,
-          "atr": 169.96,
-          "atr_pct": 1.77,
-          "entry": {
-            "ideal_price": 9500.53,
-            "limit_order": 9493.88,
-            "acceptable_max": 9724.28,
-            "entry_window": "09:15\u201310:15 AM IST",
-            "order_strategy": "GTC limit \u2014 no urgency",
-            "note": "Prev close \u20b99,628.00 | Dip ~\u20b9127.47"
-          },
-          "exit": {
-            "target_conservative": 12035.0,
-            "target_ideal": 13960.6,
-            "target_stretch": 15886.2,
-            "upside_conservative": 26.7,
-            "upside_ideal": 46.9,
-            "upside_stretch": 67.2,
-            "hold_min_days": 180,
-            "hold_max_days": 540,
-            "hold_duration": "4\u201312 weeks",
-            "sell_trigger": "Exit if fundamentals deteriorate or \u20b913,960.60 hit",
-            "hold_note": "Review monthly"
-          }
-        },
-        "name": "Apollo Hospitals",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Mildly Bullish",
-            "confidence": "Medium",
-            "composite": 64.8,
-            "price_band": {
-              "low": 9483.53,
-              "mid": 9670.49,
-              "high": 9857.45,
-              "move_pct_mid": 0.44
-            },
-            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-            "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Mildly Bullish",
-            "confidence": "Medium",
-            "composite": 58.8,
-            "price_band": {
-              "low": 9304.96,
-              "mid": 9723.01,
-              "high": 10141.06,
-              "move_pct_mid": 0.99
-            },
-            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-            "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 53.4,
-            "price_band": {
-              "low": 8771.26,
-              "mid": 9628.0,
-              "high": 10484.74,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-            "primary_risk": "News-driven spike may fade without volume confirmation"
-          }
-        },
-        "narrative": "The newsflow around APOLLOHOSP is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Above \u20b99,628, the setup stays alive. \u20b99,859 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Mildly Bullish \u2192 Neutral.",
-        "rank": 5
-      }
-    ]
-  },
-  "long_term": {
-    "label": "Long Term (6\u201318 months)",
-    "picks": [
       {
         "symbol": "HAL",
         "score": 45,
@@ -1238,7 +1115,7 @@
         "target_price": 8064.18,
         "stop_loss": 5227.81,
         "risk_reward": 7.8,
-        "holding_category": "long",
+        "holding_category": "medium",
         "sector": "Defence",
         "penalty": 0,
         "scores": {
@@ -1252,7 +1129,7 @@
           "rsi": 72.5,
           "macd_signal": "Bullish",
           "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 0.77,
+          "volume_ratio": 0.68,
           "week52_pct": 2.4,
           "bb_position": 0.73,
           "adx": null
@@ -1274,7 +1151,7 @@
             "ideal_price": 5462.47,
             "limit_order": 5458.65,
             "acceptable_max": 5617.11,
-            "entry_window": "09:15 AM IST (GTC)",
+            "entry_window": "09:15\u201310:15 AM IST",
             "order_strategy": "GTC limit \u2014 no urgency",
             "note": "Prev close \u20b95,561.50 | Dip ~\u20b999.03"
           },
@@ -1287,7 +1164,7 @@
             "upside_stretch": 68.0,
             "hold_min_days": 180,
             "hold_max_days": 540,
-            "hold_duration": "6\u201318 months",
+            "hold_duration": "4\u201312 weeks",
             "sell_trigger": "Exit if fundamentals deteriorate or \u20b98,064.18 hit",
             "hold_note": "Review monthly"
           }
@@ -1342,358 +1219,13 @@
           }
         },
         "narrative": "The move higher is happening on thin volume. Low-conviction rallies have a habit of fading just when you commit. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Buyers are in control (RSI 72), but the stock is getting ahead of itself. Best entries come after a pause. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Defence is lagging the broader tape (score 34) \u2014 an extra headwind. Range-bound between \u20b95,395 and \u20b95,695. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-        "rank": 1
-      },
-      {
-        "symbol": "DIVISLAB",
-        "score": 44,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 12655.0,
-        "change_pct": -0.62,
-        "change": -79.0,
-        "target_price": 14267.68,
-        "stop_loss": 11895.7,
-        "risk_reward": 2.3,
-        "holding_category": "long",
-        "sector": "Pharma",
-        "penalty": 0,
-        "scores": {
-          "trend": 18,
-          "momentum": 12,
-          "volume": 6,
-          "breakout": 3,
-          "price_action": 5
-        },
-        "indicators": {
-          "rsi": 63.4,
-          "macd_signal": "Bearish",
-          "sma_alignment": "Full Bull (>20>50>200)",
-          "volume_ratio": 0.97,
-          "week52_pct": 2.9,
-          "bb_position": 0.63,
-          "adx": null
-        },
-        "reasons": [
-          "Full bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI ideal zone (63.4)",
-          "OBV trending up",
-          "Near 52W high (2.9%)"
-        ],
-        "trade_plan": {
-          "category": "medium",
-          "cat_score": 7,
-          "atr": 293.21,
-          "atr_pct": 2.32,
-          "entry": {
-            "ideal_price": 12508.39,
-            "limit_order": 12499.63,
-            "acceptable_max": 12718.27,
-            "entry_window": "09:15 AM IST (GTC)",
-            "order_strategy": "Patient limit order",
-            "note": "Prev close \u20b912,655.00 | Dip ~\u20b9146.61"
-          },
-          "exit": {
-            "target_conservative": 13681.25,
-            "target_ideal": 14267.68,
-            "target_stretch": 15000.71,
-            "upside_conservative": 9.4,
-            "upside_ideal": 14.1,
-            "upside_stretch": 19.9,
-            "hold_min_days": 30,
-            "hold_max_days": 90,
-            "hold_duration": "6\u201318 months",
-            "sell_trigger": "Exit on weekly MACD bearish cross or \u20b914,267.68",
-            "hold_note": "Review weekly"
-          }
-        },
-        "name": "Divi's Laboratories",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 48.8,
-            "price_band": {
-              "low": 12332.47,
-              "mid": 12655.0,
-              "high": 12977.53,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Full Bull (>20>50>200) setup, score 44/100",
-            "primary_risk": "Gap risk at open; size positions accordingly"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 47.6,
-            "price_band": {
-              "low": 11933.8,
-              "mid": 12655.0,
-              "high": 13376.2,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 45.8,
-            "price_band": {
-              "low": 11176.98,
-              "mid": 12655.0,
-              "high": 14133.02,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Consolidation phase in BULL regime",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-          }
-        },
-        "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 63 sits in no-man's land. The stock is waiting for a trigger. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Needs to resolve \u20b912,275\u2013\u20b912,959 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-        "rank": 2
-      },
-      {
-        "symbol": "BAJFINANCE",
-        "score": 41,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 1088.0,
-        "change_pct": 1.44,
-        "change": 15.4,
-        "target_price": 1163.48,
-        "stop_loss": 1022.72,
-        "risk_reward": 1.3,
-        "holding_category": "long",
-        "sector": "NBFC",
-        "penalty": 0,
-        "scores": {
-          "trend": 15,
-          "momentum": 12,
-          "volume": 10,
-          "breakout": 0,
-          "price_action": 4
-        },
-        "indicators": {
-          "rsi": 47.5,
-          "macd_signal": "Bearish",
-          "sma_alignment": "Bull (>50>200)",
-          "volume_ratio": 1.78,
-          "week52_pct": 7.5,
-          "bb_position": 0.46,
-          "adx": null
-        },
-        "reasons": [
-          "Bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI building (47.5)",
-          "MACD histogram expanding",
-          "Above avg vol 1.8x",
-          "OBV trending up"
-        ],
-        "trade_plan": {
-          "category": "short",
-          "cat_score": 11,
-          "atr": 26.96,
-          "atr_pct": 2.48,
-          "entry": {
-            "ideal_price": 1080.45,
-            "limit_order": 1079.69,
-            "acceptable_max": 1091.26,
-            "entry_window": "09:15 AM IST (GTC)",
-            "order_strategy": "Place limit order before 9:14 AM",
-            "note": "Prev close \u20b91,088.00 | Dip ~\u20b97.55"
-          },
-          "exit": {
-            "target_conservative": 1136.52,
-            "target_ideal": 1163.48,
-            "target_stretch": 1195.83,
-            "upside_conservative": 5.2,
-            "upside_ideal": 7.7,
-            "upside_stretch": 10.7,
-            "hold_min_days": 5,
-            "hold_max_days": 15,
-            "hold_duration": "6\u201318 months",
-            "sell_trigger": "Exit when RSI > 72 or price hits \u20b91,163.48",
-            "hold_note": "Review daily"
-          }
-        },
-        "name": "Bajaj Finance",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 45.8,
-            "price_band": {
-              "low": 1058.34,
-              "mid": 1088.0,
-              "high": 1117.66,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Bull (>50>200) setup, score 41/100",
-            "primary_risk": "Gap risk at open; size positions accordingly"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Mildly Bearish",
-            "confidence": "Medium",
-            "composite": 44.6,
-            "price_band": {
-              "low": 1006.62,
-              "mid": 1072.93,
-              "high": 1139.24,
-              "move_pct_mid": -1.39
-            },
-            "catalyst": "Weak setup (41/100) \u2014 expect continued pressure",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Mildly Bearish",
-            "confidence": "Medium",
-            "composite": 42.8,
-            "price_band": {
-              "low": 921.21,
-              "mid": 1057.11,
-              "high": 1193.01,
-              "move_pct_mid": -2.84
-            },
-            "catalyst": "Structural weakness; BULL regime adds pressure",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-          }
-        },
-        "narrative": "BAJFINANCE scores 41/100 on our engine. Directionless. Neither bulls nor bears have control, and that won't change without a catalyst. RSI 48. Neutral. Nothing to act on from momentum alone. Above-average volume (1.8x) adds weight to the move. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. NBFC is lagging the broader tape (score 15) \u2014 an extra headwind. Range-bound between \u20b91,055 and \u20b91,114. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Mildly Bearish \u2192 Mildly Bearish.",
-        "rank": 3
-      },
-      {
-        "symbol": "DRREDDY",
-        "score": 41,
-        "signal": "WATCH",
-        "confidence": "MEDIUM",
-        "current_price": 1385.7,
-        "change_pct": -0.67,
-        "change": -9.4,
-        "target_price": 1482.5,
-        "stop_loss": 1302.56,
-        "risk_reward": 1.3,
-        "holding_category": "long",
-        "sector": "Pharma",
-        "penalty": 0,
-        "scores": {
-          "trend": 15,
-          "momentum": 16,
-          "volume": 6,
-          "breakout": 0,
-          "price_action": 4
-        },
-        "indicators": {
-          "rsi": 53.3,
-          "macd_signal": "Bearish",
-          "sma_alignment": "Bull (>50>200)",
-          "volume_ratio": 1.08,
-          "week52_pct": 4.6,
-          "bb_position": 0.43,
-          "adx": null
-        },
-        "reasons": [
-          "Bullish SMA alignment",
-          "EMA 12/26 bullish",
-          "RSI ideal zone (53.3)",
-          "MACD histogram expanding",
-          "OBV trending up"
-        ],
-        "trade_plan": {
-          "category": "short",
-          "cat_score": 9,
-          "atr": 34.57,
-          "atr_pct": 2.49,
-          "entry": {
-            "ideal_price": 1376.02,
-            "limit_order": 1375.06,
-            "acceptable_max": 1389.86,
-            "entry_window": "09:15 AM IST (GTC)",
-            "order_strategy": "Place limit order before 9:14 AM",
-            "note": "Prev close \u20b91,385.70 | Dip ~\u20b99.68"
-          },
-          "exit": {
-            "target_conservative": 1447.93,
-            "target_ideal": 1482.5,
-            "target_stretch": 1523.99,
-            "upside_conservative": 5.2,
-            "upside_ideal": 7.7,
-            "upside_stretch": 10.8,
-            "hold_min_days": 5,
-            "hold_max_days": 15,
-            "hold_duration": "6\u201318 months",
-            "sell_trigger": "Exit when RSI > 72 or price hits \u20b91,482.50",
-            "hold_note": "Review daily"
-          }
-        },
-        "name": "Dr. Reddy's",
-        "verdict": "HOLD",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 45.8,
-            "price_band": {
-              "low": 1347.67,
-              "mid": 1385.7,
-              "high": 1423.73,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "Bull (>50>200) setup, score 41/100",
-            "primary_risk": "Gap risk at open; size positions accordingly"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Mildly Bearish",
-            "confidence": "Medium",
-            "composite": 44.6,
-            "price_band": {
-              "low": 1281.34,
-              "mid": 1366.37,
-              "high": 1451.41,
-              "move_pct_mid": -1.39
-            },
-            "catalyst": "Weak setup (41/100) \u2014 expect continued pressure",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Mildly Bearish",
-            "confidence": "Medium",
-            "composite": 42.8,
-            "price_band": {
-              "low": 1171.83,
-              "mid": 1346.1,
-              "high": 1520.36,
-              "move_pct_mid": -2.86
-            },
-            "catalyst": "Structural weakness; BULL regime adds pressure",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-          }
-        },
-        "narrative": "DRREDDY scores 41/100 on our engine. Directionless. Neither bulls nor bears have control, and that won't change without a catalyst. RSI 53. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Range-bound between \u20b91,344 and \u20b91,419. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Mildly Bearish \u2192 Mildly Bearish.",
-        "rank": 4
+        "rank": 5
       }
     ]
+  },
+  "long_term": {
+    "label": "Long Term (6\u201318 months)",
+    "picks": []
   },
   "top_picks": [
     {
@@ -1721,7 +1253,7 @@
         "rsi": 71.7,
         "macd_signal": "Bullish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 3.33,
+        "volume_ratio": 3.05,
         "week52_pct": 0.2,
         "bb_position": 1.17,
         "adx": null
@@ -1732,7 +1264,7 @@
         "RSI strong (71.7)",
         "MACD bullish",
         "MACD histogram expanding",
-        "Volume surge 3.3x"
+        "Volume surge 3.0x"
       ],
       "trade_plan": {
         "category": "short",
@@ -1810,27 +1342,27 @@
           "primary_risk": "News-driven spike may fade without volume confirmation"
         }
       },
-      "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.3x volume \u2014 buyers mean business. Volume at 3.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+      "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.0x volume \u2014 buyers mean business. Volume at 3.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
       "rank": 1
     },
     {
       "symbol": "LT",
-      "score": 67,
+      "score": 65,
       "signal": "BUY",
       "confidence": "HIGH",
       "current_price": 4324.8,
       "change_pct": 0.81,
       "change": 34.8,
-      "target_price": 4685.76,
+      "target_price": 4508.56,
       "stop_loss": 4065.31,
-      "risk_reward": 1.5,
-      "holding_category": "medium",
+      "risk_reward": 0.8,
+      "holding_category": "short",
       "sector": "Infrastructure",
       "penalty": 0,
       "scores": {
         "trend": 22,
         "momentum": 21,
-        "volume": 8,
+        "volume": 6,
         "breakout": 5,
         "price_action": 7
       },
@@ -1838,7 +1370,7 @@
         "rsi": 64.3,
         "macd_signal": "Bullish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 1.31,
+        "volume_ratio": 1.13,
         "week52_pct": 1.6,
         "bb_position": 1.06,
         "adx": null
@@ -1852,30 +1384,30 @@
         "OBV trending up"
       ],
       "trade_plan": {
-        "category": "medium",
-        "cat_score": 12,
+        "category": "short",
+        "cat_score": 11,
         "atr": 65.63,
         "atr_pct": 1.52,
         "entry": {
-          "ideal_price": 4291.99,
-          "limit_order": 4288.99,
-          "acceptable_max": 4346.42,
+          "ideal_price": 4306.42,
+          "limit_order": 4303.41,
+          "acceptable_max": 4337.77,
           "entry_window": "09:15\u201309:45 AM IST",
-          "order_strategy": "Patient limit order",
-          "note": "Prev close \u20b94,324.80 | Dip ~\u20b932.81"
+          "order_strategy": "Place limit order before 9:14 AM",
+          "note": "Prev close \u20b94,324.80 | Dip ~\u20b918.38"
         },
         "exit": {
-          "target_conservative": 4554.5,
-          "target_ideal": 4685.76,
-          "target_stretch": 4849.83,
-          "upside_conservative": 6.1,
-          "upside_ideal": 9.2,
-          "upside_stretch": 13.0,
-          "hold_min_days": 30,
-          "hold_max_days": 90,
+          "target_conservative": 4442.93,
+          "target_ideal": 4508.56,
+          "target_stretch": 4587.31,
+          "upside_conservative": 3.2,
+          "upside_ideal": 4.7,
+          "upside_stretch": 6.5,
+          "hold_min_days": 5,
+          "hold_max_days": 15,
           "hold_duration": "5\u201315 trading days",
-          "sell_trigger": "Exit on weekly MACD bearish cross or \u20b94,685.76",
-          "hold_note": "Review weekly"
+          "sell_trigger": "Exit when RSI > 72 or price hits \u20b94,508.56",
+          "hold_note": "Review daily"
         }
       },
       "name": "Larsen & Toubro",
@@ -1886,7 +1418,7 @@
           "days": 1,
           "bias": "Bullish",
           "confidence": "High",
-          "composite": 77.8,
+          "composite": 75.8,
           "price_band": {
             "low": 4291.98,
             "mid": 4364.18,
@@ -1901,7 +1433,7 @@
           "days": 5,
           "bias": "Bullish",
           "confidence": "High",
-          "composite": 74.2,
+          "composite": 72.2,
           "price_band": {
             "low": 4251.42,
             "mid": 4412.85,
@@ -1916,7 +1448,7 @@
           "days": 21,
           "bias": "Bullish",
           "confidence": "High",
-          "composite": 70.6,
+          "composite": 68.6,
           "price_band": {
             "low": 4174.42,
             "mid": 4505.25,
@@ -1927,12 +1459,12 @@
           "primary_risk": "News-driven spike may fade without volume confirmation"
         }
       },
-      "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. The trend is about as clean as it gets \u2014 all moving averages stacked bullishly with price leading the parade. The momentum profile is constructive. RSI at 64 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,346 \u2014 let the trend work. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+      "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. Full bullish alignment. 20 above 50, 50 above 200, price above everything. This is what institutional buying looks like on a chart. Momentum is picking up nicely \u2014 RSI at 64 has room to run before hitting overbought territory. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Infrastructure is lagging the broader tape (score 38) \u2014 an extra headwind. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,338 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
       "rank": 2
     },
     {
       "symbol": "CIPLA",
-      "score": 62,
+      "score": 60,
       "signal": "BUY",
       "confidence": "MEDIUM",
       "current_price": 1589.5,
@@ -1947,7 +1479,7 @@
       "scores": {
         "trend": 22,
         "momentum": 9,
-        "volume": 14,
+        "volume": 12,
         "breakout": 10,
         "price_action": 9
       },
@@ -1955,7 +1487,7 @@
         "rsi": 78.9,
         "macd_signal": "Bullish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 3.97,
+        "volume_ratio": 2.28,
         "week52_pct": 0.3,
         "bb_position": 1.14,
         "adx": null
@@ -1965,7 +1497,7 @@
         "EMA 12/26 bullish",
         "MACD bullish",
         "MACD histogram expanding",
-        "Volume surge 4.0x",
+        "High volume 2.3x",
         "OBV trending up"
       ],
       "trade_plan": {
@@ -2003,7 +1535,7 @@
           "days": 1,
           "bias": "Bullish",
           "confidence": "High",
-          "composite": 78.8,
+          "composite": 76.8,
           "price_band": {
             "low": 1572.42,
             "mid": 1610.0,
@@ -2018,7 +1550,7 @@
           "days": 5,
           "bias": "Bullish",
           "confidence": "High",
-          "composite": 72.8,
+          "composite": 70.8,
           "price_band": {
             "low": 1551.31,
             "mid": 1635.33,
@@ -2033,7 +1565,7 @@
           "days": 21,
           "bias": "Mildly Bullish",
           "confidence": "High",
-          "composite": 67.4,
+          "composite": 65.4,
           "price_band": {
             "low": 1456.44,
             "mid": 1628.64,
@@ -2044,13 +1576,13 @@
           "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
         }
       },
-      "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 4.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
+      "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
       "rank": 3
     },
     {
       "symbol": "INDUSINDBK",
-      "score": 52,
-      "signal": "WATCH",
+      "score": 57,
+      "signal": "BUY",
       "confidence": "MEDIUM",
       "current_price": 1015.45,
       "change_pct": 3.02,
@@ -2064,7 +1596,7 @@
       "scores": {
         "trend": 14,
         "momentum": 15,
-        "volume": 12,
+        "volume": 10,
         "breakout": 10,
         "price_action": 7
       },
@@ -2072,7 +1604,7 @@
         "rsi": 65.6,
         "macd_signal": "Bullish",
         "sma_alignment": "Above 200 SMA",
-        "volume_ratio": 2.32,
+        "volume_ratio": 1.6,
         "week52_pct": 5.8,
         "bb_position": 1.01,
         "adx": null
@@ -2083,7 +1615,7 @@
         "RSI strong (65.6)",
         "MACD bullish",
         "MACD histogram expanding",
-        "High volume 2.3x"
+        "Above avg vol 1.6x"
       ],
       "trade_plan": {
         "category": "short",
@@ -2113,56 +1645,289 @@
         }
       },
       "name": "IndusInd Bank",
-      "verdict": "HOLD",
+      "verdict": "BUY",
       "forecasts": {
         "1d": {
           "label": "Tomorrow",
           "days": 1,
-          "bias": "Mildly Bullish",
-          "confidence": "Low",
-          "composite": 56.8,
+          "bias": "Bullish",
+          "confidence": "Medium",
+          "composite": 72.3,
           "price_band": {
-            "low": 991.82,
-            "mid": 1022.4,
-            "high": 1052.98,
-            "move_pct_mid": 0.68
+            "low": 1001.55,
+            "mid": 1032.13,
+            "high": 1062.71,
+            "move_pct_mid": 1.64
           },
-          "catalyst": "Heavy volume today (2.3x avg) with above 200 sma",
-          "primary_risk": "Gap risk at open; size positions accordingly"
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
         },
         "1w": {
           "label": "1 Week",
           "days": 5,
           "bias": "Mildly Bullish",
-          "confidence": "Low",
-          "composite": 55.6,
+          "confidence": "Medium",
+          "composite": 66.9,
           "price_band": {
             "low": 962.61,
             "mid": 1030.99,
             "high": 1099.37,
             "move_pct_mid": 1.53
           },
-          "catalyst": "Range-bound week; Above 200 SMA bias",
-          "primary_risk": "Regime shift or sector rotation could invalidate setup"
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
         },
         "1m": {
           "label": "1 Month",
           "days": 21,
-          "bias": "Neutral",
-          "confidence": "Low",
-          "composite": 53.8,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 61.9,
           "price_band": {
-            "low": 875.31,
-            "mid": 1015.45,
-            "high": 1155.59,
-            "move_pct_mid": 0.0
+            "low": 907.16,
+            "mid": 1047.3,
+            "high": 1187.43,
+            "move_pct_mid": 3.14
           },
-          "catalyst": "Consolidation phase in BULL regime",
-          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
         }
       },
-      "narrative": "INDUSINDBK scores 52/100 on our engine. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Above \u20b91,015, the setup stays alive. \u20b91,040 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Mildly Bullish \u2192 Neutral.",
+      "narrative": "The newsflow around INDUSINDBK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Above-average volume (1.6x) adds weight to the move. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Continuation likely above \u20b91,040 with volume expansion. Verdict: BUY. Entry zone near \u20b91,018 \u2014 speed matters. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
       "rank": 4
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "score": 53,
+      "signal": "WATCH",
+      "confidence": "MEDIUM",
+      "current_price": 518.9,
+      "change_pct": 0.37,
+      "change": 1.9,
+      "target_price": 552.12,
+      "stop_loss": 487.77,
+      "risk_reward": 1.2,
+      "holding_category": "short",
+      "sector": "Banking",
+      "penalty": 0,
+      "scores": {
+        "trend": 18,
+        "momentum": 16,
+        "volume": 4,
+        "breakout": 3,
+        "price_action": 5
+      },
+      "indicators": {
+        "rsi": 62.5,
+        "macd_signal": "Bearish",
+        "sma_alignment": "Full Bull (>20>50>200)",
+        "volume_ratio": 0.68,
+        "week52_pct": 3.4,
+        "bb_position": 0.62,
+        "adx": null
+      },
+      "reasons": [
+        "Full bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "RSI ideal zone (62.5)",
+        "MACD histogram expanding",
+        "OBV trending up"
+      ],
+      "trade_plan": {
+        "category": "short",
+        "cat_score": 9,
+        "atr": 11.86,
+        "atr_pct": 2.29,
+        "entry": {
+          "ideal_price": 515.58,
+          "limit_order": 515.22,
+          "acceptable_max": 520.46,
+          "entry_window": "09:15\u201309:45 AM IST",
+          "order_strategy": "Place limit order before 9:14 AM",
+          "note": "Prev close \u20b9518.90 | Dip ~\u20b93.32"
+        },
+        "exit": {
+          "target_conservative": 540.26,
+          "target_ideal": 552.12,
+          "target_stretch": 566.36,
+          "upside_conservative": 4.8,
+          "upside_ideal": 7.1,
+          "upside_stretch": 9.8,
+          "hold_min_days": 5,
+          "hold_max_days": 15,
+          "hold_duration": "5\u201315 trading days",
+          "sell_trigger": "Exit when RSI > 72 or price hits \u20b9552.12",
+          "hold_note": "Review daily"
+        }
+      },
+      "name": "Kotak Mahindra Bank",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Bullish",
+          "confidence": "Medium",
+          "composite": 68.3,
+          "price_band": {
+            "low": 512.97,
+            "mid": 526.02,
+            "high": 539.06,
+            "move_pct_mid": 1.37
+          },
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 62.9,
+          "price_band": {
+            "low": 496.36,
+            "mid": 525.53,
+            "high": 554.7,
+            "move_pct_mid": 1.28
+          },
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 57.9,
+          "price_band": {
+            "low": 472.7,
+            "mid": 532.49,
+            "high": 592.27,
+            "move_pct_mid": 2.62
+          },
+          "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "primary_risk": "News-driven spike may fade without volume confirmation"
+        }
+      },
+      "narrative": "The newsflow around KOTAKBANK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 62 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: sustains above \u20b9519 and pushes towards \u20b9555 as trend followers pile in. Bear case: a slip below \u20b9496 triggers trailing stops and dents the short-term thesis. A push through \u20b9531 triggers the next wave of buying. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
+      "rank": 5
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "score": 52,
+      "signal": "WATCH",
+      "confidence": "MEDIUM",
+      "current_price": 9575.5,
+      "change_pct": 0.1,
+      "change": 9.5,
+      "target_price": 13884.48,
+      "stop_loss": 9000.97,
+      "risk_reward": 7.7,
+      "holding_category": "long",
+      "sector": "Healthcare",
+      "penalty": 0,
+      "scores": {
+        "trend": 22,
+        "momentum": 5,
+        "volume": 4,
+        "breakout": 5,
+        "price_action": 8
+      },
+      "indicators": {
+        "rsi": 74.4,
+        "macd_signal": "Bullish",
+        "sma_alignment": "Full Bull (>20>50>200)",
+        "volume_ratio": 0.66,
+        "week52_pct": 1.0,
+        "bb_position": 0.87,
+        "adx": null
+      },
+      "reasons": [
+        "Full bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "MACD bullish",
+        "OBV trending up",
+        "Near upper BB",
+        "Near 52W high (1.0%)"
+      ],
+      "trade_plan": {
+        "category": "long",
+        "cat_score": 10,
+        "atr": 167.11,
+        "atr_pct": 1.75,
+        "entry": {
+          "ideal_price": 9450.17,
+          "limit_order": 9443.55,
+          "acceptable_max": 9671.25,
+          "entry_window": "09:15\u201310:15 AM IST",
+          "order_strategy": "GTC limit \u2014 no urgency",
+          "note": "Prev close \u20b99,575.50 | Dip ~\u20b9125.33"
+        },
+        "exit": {
+          "target_conservative": 11969.38,
+          "target_ideal": 13884.48,
+          "target_stretch": 15799.57,
+          "upside_conservative": 26.7,
+          "upside_ideal": 46.9,
+          "upside_stretch": 67.2,
+          "hold_min_days": 180,
+          "hold_max_days": 540,
+          "hold_duration": "4\u201312 weeks",
+          "sell_trigger": "Exit if fundamentals deteriorate or \u20b913,884.48 hit",
+          "hold_note": "Review monthly"
+        }
+      },
+      "name": "Apollo Hospitals",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Bullish",
+          "confidence": "Medium",
+          "composite": 68.8,
+          "price_band": {
+            "low": 9491.94,
+            "mid": 9675.77,
+            "high": 9859.59,
+            "move_pct_mid": 1.05
+          },
+          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+          "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 62.8,
+          "price_band": {
+            "low": 9257.88,
+            "mid": 9668.92,
+            "high": 10079.95,
+            "move_pct_mid": 0.98
+          },
+          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+          "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Mildly Bullish",
+          "confidence": "Medium",
+          "composite": 57.4,
+          "price_band": {
+            "low": 8924.57,
+            "mid": 9766.95,
+            "high": 10609.32,
+            "move_pct_mid": 2.0
+          },
+          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+          "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+        }
+      },
+      "narrative": "Overbought on declining volume \u2014 a classic combination for a pullback or at minimum a breather. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Buyers are in control (RSI 74), but the stock is getting ahead of itself. Best entries come after a pause. Newsflow is positive \u2014 1 item in the last 48 hours \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b99,576 and pushes towards \u20b910,080 as trend followers pile in. Bear case: a slip below \u20b99,258 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b99,805 with volume expansion. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
+      "rank": 6
     },
     {
       "symbol": "PERSISTENT",
@@ -2211,7 +1976,7 @@
           "ideal_price": 6297.59,
           "limit_order": 6293.18,
           "acceptable_max": 6493.29,
-          "entry_window": "09:15\u201309:45 AM IST",
+          "entry_window": "09:15\u201310:15 AM IST",
           "order_strategy": "GTC limit \u2014 no urgency",
           "note": "Prev close \u20b96,429.00 | Dip ~\u20b9131.41"
         },
@@ -2224,7 +1989,7 @@
           "upside_stretch": 68.4,
           "hold_min_days": 180,
           "hold_max_days": 540,
-          "hold_duration": "5\u201315 trading days",
+          "hold_duration": "4\u201312 weeks",
           "sell_trigger": "Exit if fundamentals deteriorate or \u20b99,322.05 hit",
           "hold_note": "Review monthly"
         }
@@ -2278,125 +2043,8 @@
           "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
         }
       },
-      "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 50 sits in no-man's land. The stock is waiting for a trigger. News sentiment is cautious across 2 recent items \u2014 'Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 29) \u2014 an extra headwind. Needs to resolve \u20b96,236\u2013\u20b96,583 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 5
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "score": 49,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 520.85,
-      "change_pct": 0.38,
-      "change": 1.95,
-      "target_price": 552.53,
-      "stop_loss": 489.6,
-      "risk_reward": 1.1,
-      "holding_category": "short",
-      "sector": "Banking",
-      "penalty": 0,
-      "scores": {
-        "trend": 18,
-        "momentum": 16,
-        "volume": 6,
-        "breakout": 3,
-        "price_action": 6
-      },
-      "indicators": {
-        "rsi": 57.0,
-        "macd_signal": "Bearish",
-        "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 1.1,
-        "week52_pct": 3.0,
-        "bb_position": 0.67,
-        "adx": null
-      },
-      "reasons": [
-        "Full bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "RSI ideal zone (57.0)",
-        "MACD histogram expanding",
-        "OBV trending up",
-        "Near 52W high (3.0%)"
-      ],
-      "trade_plan": {
-        "category": "short",
-        "cat_score": 9,
-        "atr": 11.31,
-        "atr_pct": 2.17,
-        "entry": {
-          "ideal_price": 517.68,
-          "limit_order": 517.32,
-          "acceptable_max": 522.41,
-          "entry_window": "09:15\u201310:15 AM IST",
-          "order_strategy": "Place limit order before 9:14 AM",
-          "note": "Prev close \u20b9520.85 | Dip ~\u20b93.17"
-        },
-        "exit": {
-          "target_conservative": 541.22,
-          "target_ideal": 552.53,
-          "target_stretch": 566.11,
-          "upside_conservative": 4.5,
-          "upside_ideal": 6.7,
-          "upside_stretch": 9.4,
-          "hold_min_days": 5,
-          "hold_max_days": 15,
-          "hold_duration": "4\u201312 weeks",
-          "sell_trigger": "Exit when RSI > 72 or price hits \u20b9552.53",
-          "hold_note": "Review daily"
-        }
-      },
-      "name": "Kotak Mahindra Bank",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Neutral",
-          "confidence": "Low",
-          "composite": 53.8,
-          "price_band": {
-            "low": 508.41,
-            "mid": 520.85,
-            "high": 533.29,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Full Bull (>20>50>200) setup, score 49/100",
-          "primary_risk": "Gap risk at open; size positions accordingly"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Neutral",
-          "confidence": "Low",
-          "composite": 52.6,
-          "price_band": {
-            "low": 493.03,
-            "mid": 520.85,
-            "high": 548.67,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
-          "primary_risk": "Regime shift or sector rotation could invalidate setup"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Neutral",
-          "confidence": "Low",
-          "composite": 50.8,
-          "price_band": {
-            "low": 463.84,
-            "mid": 520.85,
-            "high": 577.86,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Consolidation phase in BULL regime",
-          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-        }
-      },
-      "narrative": "KOTAKBANK scores 49/100 on our engine. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 57 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Needs to resolve \u20b9505\u2013\u20b9533 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 6
+      "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 50 sits in no-man's land. The stock is waiting for a trigger. News sentiment is cautious across 2 recent items \u2014 'Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 28) \u2014 an extra headwind. Needs to resolve \u20b96,236\u2013\u20b96,583 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+      "rank": 7
     },
     {
       "symbol": "COFORGE",
@@ -2423,7 +2071,7 @@
         "rsi": 75.7,
         "macd_signal": "Bullish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.39,
+        "volume_ratio": 0.32,
         "week52_pct": 0.0,
         "bb_position": 0.87,
         "adx": null
@@ -2512,74 +2160,74 @@
           "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
         }
       },
-      "narrative": "Volume isn't backing this advance. That's a yellow flag \u2014 real breakouts come with participation. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Buyers are in control (RSI 76), but the stock is getting ahead of itself. Best entries come after a pause. Volume is thin (0.4x) \u2014 take any move with a pinch of salt. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 29) \u2014 an extra headwind. Range-bound between \u20b92,260 and \u20b92,386. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 7
+      "narrative": "Volume isn't backing this advance. That's a yellow flag \u2014 real breakouts come with participation. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. Buyers are in control (RSI 76), but the stock is getting ahead of itself. Best entries come after a pause. Volume is thin (0.3x) \u2014 take any move with a pinch of salt. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 28) \u2014 an extra headwind. Range-bound between \u20b92,260 and \u20b92,386. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+      "rank": 8
     },
     {
-      "symbol": "JSWSTEEL",
-      "score": 48,
+      "symbol": "DRREDDY",
+      "score": 46,
       "signal": "WATCH",
       "confidence": "MEDIUM",
-      "current_price": 1325.4,
-      "change_pct": 0.99,
-      "change": 13.0,
-      "target_price": 1921.83,
-      "stop_loss": 1245.88,
-      "risk_reward": 7.7,
+      "current_price": 1395.1,
+      "change_pct": 1.76,
+      "change": 24.1,
+      "target_price": 2022.89,
+      "stop_loss": 1311.39,
+      "risk_reward": 7.8,
       "holding_category": "long",
-      "sector": "Metals",
+      "sector": "Pharma",
       "penalty": 0,
       "scores": {
         "trend": 22,
-        "momentum": 12,
-        "volume": 6,
-        "breakout": 3,
-        "price_action": 5
+        "momentum": 16,
+        "volume": 4,
+        "breakout": 0,
+        "price_action": 4
       },
       "indicators": {
-        "rsi": 47.9,
+        "rsi": 52.3,
         "macd_signal": "Bearish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 1.02,
-        "week52_pct": 3.3,
-        "bb_position": 0.56,
+        "volume_ratio": 0.68,
+        "week52_pct": 3.9,
+        "bb_position": 0.51,
         "adx": null
       },
       "reasons": [
         "Full bullish SMA alignment",
         "EMA 12/26 bullish",
-        "RSI building (47.9)",
+        "RSI ideal zone (52.3)",
         "MACD histogram expanding",
         "OBV trending up"
       ],
       "trade_plan": {
         "category": "long",
         "cat_score": 12,
-        "atr": 25.99,
-        "atr_pct": 1.96,
+        "atr": 34.86,
+        "atr_pct": 2.5,
         "entry": {
-          "ideal_price": 1305.91,
-          "limit_order": 1305.0,
-          "acceptable_max": 1338.65,
+          "ideal_price": 1368.95,
+          "limit_order": 1367.99,
+          "acceptable_max": 1409.05,
           "entry_window": "09:15\u201310:15 AM IST",
           "order_strategy": "GTC limit \u2014 no urgency",
-          "note": "Prev close \u20b91,325.40 | Dip ~\u20b919.49"
+          "note": "Prev close \u20b91,395.10 | Dip ~\u20b926.15"
         },
         "exit": {
-          "target_conservative": 1656.75,
-          "target_ideal": 1921.83,
-          "target_stretch": 2186.91,
-          "upside_conservative": 26.9,
-          "upside_ideal": 47.2,
-          "upside_stretch": 67.5,
+          "target_conservative": 1743.87,
+          "target_ideal": 2022.89,
+          "target_stretch": 2301.91,
+          "upside_conservative": 27.4,
+          "upside_ideal": 47.8,
+          "upside_stretch": 68.2,
           "hold_min_days": 180,
           "hold_max_days": 540,
           "hold_duration": "4\u201312 weeks",
-          "sell_trigger": "Exit if fundamentals deteriorate or \u20b91,921.83 hit",
+          "sell_trigger": "Exit if fundamentals deteriorate or \u20b92,022.89 hit",
           "hold_note": "Review monthly"
         }
       },
-      "name": "JSW Steel",
+      "name": "Dr. Reddy's",
       "verdict": "HOLD",
       "forecasts": {
         "1d": {
@@ -2587,14 +2235,14 @@
           "days": 1,
           "bias": "Neutral",
           "confidence": "Low",
-          "composite": 52.8,
+          "composite": 50.8,
           "price_band": {
-            "low": 1296.81,
-            "mid": 1325.4,
-            "high": 1353.99,
+            "low": 1356.75,
+            "mid": 1395.1,
+            "high": 1433.45,
             "move_pct_mid": 0.0
           },
-          "catalyst": "Full Bull (>20>50>200) setup, score 48/100",
+          "catalyst": "Full Bull (>20>50>200) setup, score 46/100",
           "primary_risk": "Gap risk at open; size positions accordingly"
         },
         "1w": {
@@ -2602,11 +2250,11 @@
           "days": 5,
           "bias": "Neutral",
           "confidence": "Low",
-          "composite": 51.6,
+          "composite": 49.6,
           "price_band": {
-            "low": 1261.47,
-            "mid": 1325.4,
-            "high": 1389.33,
+            "low": 1309.36,
+            "mid": 1395.1,
+            "high": 1480.84,
             "move_pct_mid": 0.0
           },
           "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
@@ -2617,135 +2265,18 @@
           "days": 21,
           "bias": "Neutral",
           "confidence": "Low",
-          "composite": 49.8,
+          "composite": 47.8,
           "price_band": {
-            "low": 1194.39,
-            "mid": 1325.4,
-            "high": 1456.41,
+            "low": 1219.38,
+            "mid": 1395.1,
+            "high": 1570.82,
             "move_pct_mid": 0.0
           },
           "catalyst": "Consolidation phase in BULL regime",
           "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
         }
       },
-      "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 48. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Metals is lagging the broader tape (score 27) \u2014 an extra headwind. Needs to resolve \u20b91,286\u2013\u20b91,357 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 8
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "score": 48,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 9628.0,
-      "change_pct": 0.55,
-      "change": 52.5,
-      "target_price": 13960.6,
-      "stop_loss": 9050.32,
-      "risk_reward": 7.7,
-      "holding_category": "long",
-      "sector": "Healthcare",
-      "penalty": 10,
-      "scores": {
-        "trend": 22,
-        "momentum": 9,
-        "volume": 6,
-        "breakout": 5,
-        "price_action": 8
-      },
-      "indicators": {
-        "rsi": 78.6,
-        "macd_signal": "Bullish",
-        "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.97,
-        "week52_pct": 0.9,
-        "bb_position": 0.95,
-        "adx": null
-      },
-      "reasons": [
-        "Full bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "MACD bullish",
-        "MACD histogram expanding",
-        "OBV trending up",
-        "Near upper BB"
-      ],
-      "trade_plan": {
-        "category": "long",
-        "cat_score": 10,
-        "atr": 169.96,
-        "atr_pct": 1.77,
-        "entry": {
-          "ideal_price": 9500.53,
-          "limit_order": 9493.88,
-          "acceptable_max": 9724.28,
-          "entry_window": "09:15\u201310:15 AM IST",
-          "order_strategy": "GTC limit \u2014 no urgency",
-          "note": "Prev close \u20b99,628.00 | Dip ~\u20b9127.47"
-        },
-        "exit": {
-          "target_conservative": 12035.0,
-          "target_ideal": 13960.6,
-          "target_stretch": 15886.2,
-          "upside_conservative": 26.7,
-          "upside_ideal": 46.9,
-          "upside_stretch": 67.2,
-          "hold_min_days": 180,
-          "hold_max_days": 540,
-          "hold_duration": "4\u201312 weeks",
-          "sell_trigger": "Exit if fundamentals deteriorate or \u20b913,960.60 hit",
-          "hold_note": "Review monthly"
-        }
-      },
-      "name": "Apollo Hospitals",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Mildly Bullish",
-          "confidence": "Medium",
-          "composite": 64.8,
-          "price_band": {
-            "low": 9483.53,
-            "mid": 9670.49,
-            "high": 9857.45,
-            "move_pct_mid": 0.44
-          },
-          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-          "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Mildly Bullish",
-          "confidence": "Medium",
-          "composite": 58.8,
-          "price_band": {
-            "low": 9304.96,
-            "mid": 9723.01,
-            "high": 10141.06,
-            "move_pct_mid": 0.99
-          },
-          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-          "primary_risk": "Overbought (RSI 79) \u2014 chase risk high"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 53.4,
-          "price_band": {
-            "low": 8771.26,
-            "mid": 9628.0,
-            "high": 10484.74,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-          "primary_risk": "News-driven spike may fade without volume confirmation"
-        }
-      },
-      "narrative": "The newsflow around APOLLOHOSP is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Above \u20b99,628, the setup stays alive. \u20b99,859 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Mildly Bullish \u2192 Neutral.",
+      "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 52 sits in no-man's land. The stock is waiting for a trigger. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Range-bound between \u20b91,353 and \u20b91,429. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
       "rank": 9
     },
     {
@@ -2773,7 +2304,7 @@
         "rsi": 72.5,
         "macd_signal": "Bullish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.77,
+        "volume_ratio": 0.68,
         "week52_pct": 2.4,
         "bb_position": 0.73,
         "adx": null
@@ -2795,7 +2326,7 @@
           "ideal_price": 5462.47,
           "limit_order": 5458.65,
           "acceptable_max": 5617.11,
-          "entry_window": "09:15 AM IST (GTC)",
+          "entry_window": "09:15\u201310:15 AM IST",
           "order_strategy": "GTC limit \u2014 no urgency",
           "note": "Prev close \u20b95,561.50 | Dip ~\u20b999.03"
         },
@@ -2808,7 +2339,7 @@
           "upside_stretch": 68.0,
           "hold_min_days": 180,
           "hold_max_days": 540,
-          "hold_duration": "6\u201318 months",
+          "hold_duration": "4\u201312 weeks",
           "sell_trigger": "Exit if fundamentals deteriorate or \u20b98,064.18 hit",
           "hold_note": "Review monthly"
         }
@@ -2866,355 +2397,6 @@
       "rank": 10
     },
     {
-      "symbol": "DIVISLAB",
-      "score": 44,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 12655.0,
-      "change_pct": -0.62,
-      "change": -79.0,
-      "target_price": 14267.68,
-      "stop_loss": 11895.7,
-      "risk_reward": 2.3,
-      "holding_category": "medium",
-      "sector": "Pharma",
-      "penalty": 0,
-      "scores": {
-        "trend": 18,
-        "momentum": 12,
-        "volume": 6,
-        "breakout": 3,
-        "price_action": 5
-      },
-      "indicators": {
-        "rsi": 63.4,
-        "macd_signal": "Bearish",
-        "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.97,
-        "week52_pct": 2.9,
-        "bb_position": 0.63,
-        "adx": null
-      },
-      "reasons": [
-        "Full bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "RSI ideal zone (63.4)",
-        "OBV trending up",
-        "Near 52W high (2.9%)"
-      ],
-      "trade_plan": {
-        "category": "medium",
-        "cat_score": 7,
-        "atr": 293.21,
-        "atr_pct": 2.32,
-        "entry": {
-          "ideal_price": 12508.39,
-          "limit_order": 12499.63,
-          "acceptable_max": 12718.27,
-          "entry_window": "09:15 AM IST (GTC)",
-          "order_strategy": "Patient limit order",
-          "note": "Prev close \u20b912,655.00 | Dip ~\u20b9146.61"
-        },
-        "exit": {
-          "target_conservative": 13681.25,
-          "target_ideal": 14267.68,
-          "target_stretch": 15000.71,
-          "upside_conservative": 9.4,
-          "upside_ideal": 14.1,
-          "upside_stretch": 19.9,
-          "hold_min_days": 30,
-          "hold_max_days": 90,
-          "hold_duration": "6\u201318 months",
-          "sell_trigger": "Exit on weekly MACD bearish cross or \u20b914,267.68",
-          "hold_note": "Review weekly"
-        }
-      },
-      "name": "Divi's Laboratories",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 48.8,
-          "price_band": {
-            "low": 12332.47,
-            "mid": 12655.0,
-            "high": 12977.53,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Full Bull (>20>50>200) setup, score 44/100",
-          "primary_risk": "Gap risk at open; size positions accordingly"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 47.6,
-          "price_band": {
-            "low": 11933.8,
-            "mid": 12655.0,
-            "high": 13376.2,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
-          "primary_risk": "Regime shift or sector rotation could invalidate setup"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 45.8,
-          "price_band": {
-            "low": 11176.98,
-            "mid": 12655.0,
-            "high": 14133.02,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Consolidation phase in BULL regime",
-          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-        }
-      },
-      "narrative": "Here's the wrinkle: the trend is intact but momentum has started to cool. That usually means consolidation ahead, not a collapse \u2014 but chasing here is risky. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 63 sits in no-man's land. The stock is waiting for a trigger. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Needs to resolve \u20b912,275\u2013\u20b912,959 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-      "rank": 11
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "score": 41,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 1088.0,
-      "change_pct": 1.44,
-      "change": 15.4,
-      "target_price": 1163.48,
-      "stop_loss": 1022.72,
-      "risk_reward": 1.3,
-      "holding_category": "short",
-      "sector": "NBFC",
-      "penalty": 0,
-      "scores": {
-        "trend": 15,
-        "momentum": 12,
-        "volume": 10,
-        "breakout": 0,
-        "price_action": 4
-      },
-      "indicators": {
-        "rsi": 47.5,
-        "macd_signal": "Bearish",
-        "sma_alignment": "Bull (>50>200)",
-        "volume_ratio": 1.78,
-        "week52_pct": 7.5,
-        "bb_position": 0.46,
-        "adx": null
-      },
-      "reasons": [
-        "Bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "RSI building (47.5)",
-        "MACD histogram expanding",
-        "Above avg vol 1.8x",
-        "OBV trending up"
-      ],
-      "trade_plan": {
-        "category": "short",
-        "cat_score": 11,
-        "atr": 26.96,
-        "atr_pct": 2.48,
-        "entry": {
-          "ideal_price": 1080.45,
-          "limit_order": 1079.69,
-          "acceptable_max": 1091.26,
-          "entry_window": "09:15 AM IST (GTC)",
-          "order_strategy": "Place limit order before 9:14 AM",
-          "note": "Prev close \u20b91,088.00 | Dip ~\u20b97.55"
-        },
-        "exit": {
-          "target_conservative": 1136.52,
-          "target_ideal": 1163.48,
-          "target_stretch": 1195.83,
-          "upside_conservative": 5.2,
-          "upside_ideal": 7.7,
-          "upside_stretch": 10.7,
-          "hold_min_days": 5,
-          "hold_max_days": 15,
-          "hold_duration": "6\u201318 months",
-          "sell_trigger": "Exit when RSI > 72 or price hits \u20b91,163.48",
-          "hold_note": "Review daily"
-        }
-      },
-      "name": "Bajaj Finance",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 45.8,
-          "price_band": {
-            "low": 1058.34,
-            "mid": 1088.0,
-            "high": 1117.66,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Bull (>50>200) setup, score 41/100",
-          "primary_risk": "Gap risk at open; size positions accordingly"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Mildly Bearish",
-          "confidence": "Medium",
-          "composite": 44.6,
-          "price_band": {
-            "low": 1006.62,
-            "mid": 1072.93,
-            "high": 1139.24,
-            "move_pct_mid": -1.39
-          },
-          "catalyst": "Weak setup (41/100) \u2014 expect continued pressure",
-          "primary_risk": "Regime shift or sector rotation could invalidate setup"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Mildly Bearish",
-          "confidence": "Medium",
-          "composite": 42.8,
-          "price_band": {
-            "low": 921.21,
-            "mid": 1057.11,
-            "high": 1193.01,
-            "move_pct_mid": -2.84
-          },
-          "catalyst": "Structural weakness; BULL regime adds pressure",
-          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-        }
-      },
-      "narrative": "BAJFINANCE scores 41/100 on our engine. Directionless. Neither bulls nor bears have control, and that won't change without a catalyst. RSI 48. Neutral. Nothing to act on from momentum alone. Above-average volume (1.8x) adds weight to the move. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. NBFC is lagging the broader tape (score 15) \u2014 an extra headwind. Range-bound between \u20b91,055 and \u20b91,114. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Mildly Bearish \u2192 Mildly Bearish.",
-      "rank": 12
-    },
-    {
-      "symbol": "DRREDDY",
-      "score": 41,
-      "signal": "WATCH",
-      "confidence": "MEDIUM",
-      "current_price": 1385.7,
-      "change_pct": -0.67,
-      "change": -9.4,
-      "target_price": 1482.5,
-      "stop_loss": 1302.56,
-      "risk_reward": 1.3,
-      "holding_category": "short",
-      "sector": "Pharma",
-      "penalty": 0,
-      "scores": {
-        "trend": 15,
-        "momentum": 16,
-        "volume": 6,
-        "breakout": 0,
-        "price_action": 4
-      },
-      "indicators": {
-        "rsi": 53.3,
-        "macd_signal": "Bearish",
-        "sma_alignment": "Bull (>50>200)",
-        "volume_ratio": 1.08,
-        "week52_pct": 4.6,
-        "bb_position": 0.43,
-        "adx": null
-      },
-      "reasons": [
-        "Bullish SMA alignment",
-        "EMA 12/26 bullish",
-        "RSI ideal zone (53.3)",
-        "MACD histogram expanding",
-        "OBV trending up"
-      ],
-      "trade_plan": {
-        "category": "short",
-        "cat_score": 9,
-        "atr": 34.57,
-        "atr_pct": 2.49,
-        "entry": {
-          "ideal_price": 1376.02,
-          "limit_order": 1375.06,
-          "acceptable_max": 1389.86,
-          "entry_window": "09:15 AM IST (GTC)",
-          "order_strategy": "Place limit order before 9:14 AM",
-          "note": "Prev close \u20b91,385.70 | Dip ~\u20b99.68"
-        },
-        "exit": {
-          "target_conservative": 1447.93,
-          "target_ideal": 1482.5,
-          "target_stretch": 1523.99,
-          "upside_conservative": 5.2,
-          "upside_ideal": 7.7,
-          "upside_stretch": 10.8,
-          "hold_min_days": 5,
-          "hold_max_days": 15,
-          "hold_duration": "6\u201318 months",
-          "sell_trigger": "Exit when RSI > 72 or price hits \u20b91,482.50",
-          "hold_note": "Review daily"
-        }
-      },
-      "name": "Dr. Reddy's",
-      "verdict": "HOLD",
-      "forecasts": {
-        "1d": {
-          "label": "Tomorrow",
-          "days": 1,
-          "bias": "Neutral",
-          "confidence": "Medium",
-          "composite": 45.8,
-          "price_band": {
-            "low": 1347.67,
-            "mid": 1385.7,
-            "high": 1423.73,
-            "move_pct_mid": 0.0
-          },
-          "catalyst": "Bull (>50>200) setup, score 41/100",
-          "primary_risk": "Gap risk at open; size positions accordingly"
-        },
-        "1w": {
-          "label": "1 Week",
-          "days": 5,
-          "bias": "Mildly Bearish",
-          "confidence": "Medium",
-          "composite": 44.6,
-          "price_band": {
-            "low": 1281.34,
-            "mid": 1366.37,
-            "high": 1451.41,
-            "move_pct_mid": -1.39
-          },
-          "catalyst": "Weak setup (41/100) \u2014 expect continued pressure",
-          "primary_risk": "Regime shift or sector rotation could invalidate setup"
-        },
-        "1m": {
-          "label": "1 Month",
-          "days": 21,
-          "bias": "Mildly Bearish",
-          "confidence": "Medium",
-          "composite": 42.8,
-          "price_band": {
-            "low": 1171.83,
-            "mid": 1346.1,
-            "high": 1520.36,
-            "move_pct_mid": -2.86
-          },
-          "catalyst": "Structural weakness; BULL regime adds pressure",
-          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-        }
-      },
-      "narrative": "DRREDDY scores 41/100 on our engine. Directionless. Neither bulls nor bears have control, and that won't change without a catalyst. RSI 53. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Range-bound between \u20b91,344 and \u20b91,419. Patience over conviction. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Mildly Bearish \u2192 Mildly Bearish.",
-      "rank": 13
-    },
-    {
       "symbol": "HDFCBANK",
       "score": 39,
       "signal": "AVOID",
@@ -3239,7 +2421,7 @@
         "rsi": 51.4,
         "macd_signal": "Bearish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.85,
+        "volume_ratio": 0.7,
         "week52_pct": 11.5,
         "bb_position": 0.73,
         "adx": null
@@ -3325,19 +2507,135 @@
           "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
         }
       },
-      "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 51. Neutral. Nothing to act on from momentum alone. News sentiment is cautious across 1 recent item \u2014 'HDFC Bank shares slips, stock hovers near \u20b9874' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. \u20b9850 is the line in the sand. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
-      "rank": 14
+      "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. RSI 51. Neutral. Nothing to act on from momentum alone. News sentiment is cautious across 1 recent item \u2014 'HDFC Bank shares slips, stock hovers near \u20b9874' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. \u20b9850 is the line in the sand. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
+      "rank": 11
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "score": 39,
+      "signal": "AVOID",
+      "confidence": "LOW",
+      "current_price": 1088.0,
+      "change_pct": 1.44,
+      "change": 15.4,
+      "target_price": 1236.26,
+      "stop_loss": 1022.72,
+      "risk_reward": 2.5,
+      "holding_category": "medium",
+      "sector": "NBFC",
+      "penalty": 0,
+      "scores": {
+        "trend": 15,
+        "momentum": 12,
+        "volume": 8,
+        "breakout": 0,
+        "price_action": 4
+      },
+      "indicators": {
+        "rsi": 47.5,
+        "macd_signal": "Bearish",
+        "sma_alignment": "Bull (>50>200)",
+        "volume_ratio": 1.26,
+        "week52_pct": 7.5,
+        "bb_position": 0.46,
+        "adx": null
+      },
+      "reasons": [
+        "Bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "RSI building (47.5)",
+        "MACD histogram expanding",
+        "OBV trending up"
+      ],
+      "trade_plan": {
+        "category": "medium",
+        "cat_score": 9,
+        "atr": 26.96,
+        "atr_pct": 2.48,
+        "entry": {
+          "ideal_price": 1074.52,
+          "limit_order": 1073.77,
+          "acceptable_max": 1093.44,
+          "entry_window": "09:15\u201310:15 AM IST",
+          "order_strategy": "Patient limit order",
+          "note": "Prev close \u20b91,088.00 | Dip ~\u20b913.48"
+        },
+        "exit": {
+          "target_conservative": 1182.35,
+          "target_ideal": 1236.26,
+          "target_stretch": 1303.66,
+          "upside_conservative": 10.0,
+          "upside_ideal": 15.1,
+          "upside_stretch": 21.3,
+          "hold_min_days": 30,
+          "hold_max_days": 90,
+          "hold_duration": "4\u201312 weeks",
+          "sell_trigger": "Exit on weekly MACD bearish cross or \u20b91,236.26",
+          "hold_note": "Review weekly"
+        }
+      },
+      "name": "Bajaj Finance",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 43.8,
+          "price_band": {
+            "low": 1051.6,
+            "mid": 1081.26,
+            "high": 1110.92,
+            "move_pct_mid": -0.62
+          },
+          "catalyst": "Bull (>50>200) setup, score 39/100",
+          "primary_risk": "Gap risk at open; size positions accordingly"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 42.6,
+          "price_band": {
+            "low": 1006.62,
+            "mid": 1072.93,
+            "high": 1139.24,
+            "move_pct_mid": -1.39
+          },
+          "catalyst": "Weak setup (39/100) \u2014 expect continued pressure",
+          "primary_risk": "Regime shift or sector rotation could invalidate setup"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 40.8,
+          "price_band": {
+            "low": 921.21,
+            "mid": 1057.11,
+            "high": 1193.01,
+            "move_pct_mid": -2.84
+          },
+          "catalyst": "Structural weakness; BULL regime adds pressure",
+          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+        }
+      },
+      "narrative": "BAJFINANCE scores 39/100 on our engine. There's no discernible trend. The stock is range-bound and waiting for direction. RSI 48. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. NBFC is lagging the broader tape (score 16) \u2014 an extra headwind. \u20b91,055 is the line in the sand. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
+      "rank": 12
     },
     {
       "symbol": "EICHERMOT",
-      "score": 38,
+      "score": 37,
       "signal": "AVOID",
       "confidence": "LOW",
-      "current_price": 8411.0,
-      "change_pct": 0.66,
-      "change": 55.0,
-      "target_price": 12195.95,
-      "stop_loss": 7906.34,
+      "current_price": 8356.0,
+      "change_pct": -0.88,
+      "change": -74.0,
+      "target_price": 12116.2,
+      "stop_loss": 7854.64,
       "risk_reward": 7.8,
       "holding_category": "long",
       "sector": "Automobiles",
@@ -3347,15 +2645,15 @@
         "momentum": 0,
         "volume": 4,
         "breakout": 5,
-        "price_action": 7
+        "price_action": 6
       },
       "indicators": {
-        "rsi": 73.5,
+        "rsi": 73.9,
         "macd_signal": "Bearish",
         "sma_alignment": "Full Bull (>20>50>200)",
-        "volume_ratio": 0.82,
-        "week52_pct": 1.3,
-        "bb_position": 0.85,
+        "volume_ratio": 0.41,
+        "week52_pct": 2.0,
+        "bb_position": 0.79,
         "adx": null
       },
       "reasons": [
@@ -3363,32 +2661,32 @@
         "EMA 12/26 bullish",
         "OBV trending up",
         "Near upper BB",
-        "Near 52W high (1.3%)"
+        "Near 52W high (2.0%)"
       ],
       "trade_plan": {
         "category": "long",
         "cat_score": 10,
-        "atr": 170.82,
-        "atr_pct": 2.03,
+        "atr": 172.32,
+        "atr_pct": 2.06,
         "entry": {
-          "ideal_price": 8282.88,
-          "limit_order": 8277.08,
-          "acceptable_max": 8495.11,
+          "ideal_price": 8226.76,
+          "limit_order": 8221.0,
+          "acceptable_max": 8439.56,
           "entry_window": "09:15 AM IST (GTC)",
           "order_strategy": "GTC limit \u2014 no urgency",
-          "note": "Prev close \u20b98,411.00 | Dip ~\u20b9128.12"
+          "note": "Prev close \u20b98,356.00 | Dip ~\u20b9129.24"
         },
         "exit": {
-          "target_conservative": 10513.75,
-          "target_ideal": 12195.95,
-          "target_stretch": 13878.15,
-          "upside_conservative": 26.9,
-          "upside_ideal": 47.2,
+          "target_conservative": 10445.0,
+          "target_ideal": 12116.2,
+          "target_stretch": 13787.4,
+          "upside_conservative": 27.0,
+          "upside_ideal": 47.3,
           "upside_stretch": 67.6,
           "hold_min_days": 180,
           "hold_max_days": 540,
           "hold_duration": "6\u201318 months",
-          "sell_trigger": "Exit if fundamentals deteriorate or \u20b912,195.95 hit",
+          "sell_trigger": "Exit if fundamentals deteriorate or \u20b912,116.20 hit",
           "hold_note": "Review monthly"
         }
       },
@@ -3400,12 +2698,12 @@
           "days": 1,
           "bias": "Mildly Bearish",
           "confidence": "Medium",
-          "composite": 42.8,
+          "composite": 41.8,
           "price_band": {
-            "low": 8180.39,
-            "mid": 8368.3,
-            "high": 8556.2,
-            "move_pct_mid": -0.51
+            "low": 8123.37,
+            "mid": 8312.92,
+            "high": 8502.47,
+            "move_pct_mid": -0.52
           },
           "catalyst": "RSI at 74 \u2014 momentum carryover likely",
           "primary_risk": "Gap risk at open; size positions accordingly"
@@ -3415,14 +2713,14 @@
           "days": 5,
           "bias": "Mildly Bearish",
           "confidence": "Medium",
-          "composite": 41.6,
+          "composite": 40.6,
           "price_band": {
-            "low": 7895.35,
-            "mid": 8315.51,
-            "high": 8735.67,
-            "move_pct_mid": -1.14
+            "low": 7835.82,
+            "mid": 8259.67,
+            "high": 8683.52,
+            "move_pct_mid": -1.15
           },
-          "catalyst": "Weak setup (38/100) \u2014 expect continued pressure",
+          "catalyst": "Weak setup (37/100) \u2014 expect continued pressure",
           "primary_risk": "Regime shift or sector rotation could invalidate setup"
         },
         "1m": {
@@ -3430,45 +2728,274 @@
           "days": 21,
           "bias": "Mildly Bearish",
           "confidence": "Medium",
-          "composite": 39.8,
+          "composite": 38.8,
           "price_band": {
-            "low": 7354.23,
-            "mid": 8215.3,
-            "high": 9076.38,
-            "move_pct_mid": -2.33
+            "low": 7289.95,
+            "mid": 8158.58,
+            "high": 9027.22,
+            "move_pct_mid": -2.36
           },
           "catalyst": "Structural weakness; BULL regime adds pressure",
           "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
         }
       },
-      "narrative": "RSI is stretched and the volume is thinning. That's the kind of setup where profit-taking hits without warning. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. RSI is at 74 \u2014 momentum is real but getting stretched. A consolidation here would be healthy, not alarming. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Automobiles is lagging the broader tape (score 20) \u2014 an extra headwind. \u20b98,159 is the line in the sand. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
+      "narrative": "RSI is stretched and the volume is thinning. That's the kind of setup where profit-taking hits without warning. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. RSI is at 74 \u2014 momentum is real but getting stretched. A consolidation here would be healthy, not alarming. Volume is thin (0.4x) \u2014 take any move with a pinch of salt. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Automobiles is lagging the broader tape (score 20) \u2014 an extra headwind. \u20b98,105 is the line in the sand. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
+      "rank": 13
+    },
+    {
+      "symbol": "TRENT",
+      "score": 33,
+      "signal": "AVOID",
+      "confidence": "LOW",
+      "current_price": 3195.9,
+      "change_pct": -0.78,
+      "change": -25.1,
+      "target_price": 3462.1,
+      "stop_loss": 3004.15,
+      "risk_reward": 1.5,
+      "holding_category": "short",
+      "sector": "Retail",
+      "penalty": 0,
+      "scores": {
+        "trend": 15,
+        "momentum": 8,
+        "volume": 10,
+        "breakout": 0,
+        "price_action": 0
+      },
+      "indicators": {
+        "rsi": 40.7,
+        "macd_signal": "Bearish",
+        "sma_alignment": "Bull (>50>200)",
+        "volume_ratio": 7.68,
+        "week52_pct": 26.2,
+        "bb_position": 0.25,
+        "adx": null
+      },
+      "reasons": [
+        "Bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "MACD histogram expanding",
+        "Volume surge 7.7x"
+      ],
+      "trade_plan": {
+        "category": "short",
+        "cat_score": 6,
+        "atr": 95.07,
+        "atr_pct": 2.97,
+        "entry": {
+          "ideal_price": 3169.28,
+          "limit_order": 3167.06,
+          "acceptable_max": 3205.49,
+          "entry_window": "09:15\u201309:45 AM IST",
+          "order_strategy": "Place limit order before 9:14 AM",
+          "note": "Prev close \u20b93,195.90 | Dip ~\u20b926.62"
+        },
+        "exit": {
+          "target_conservative": 3367.03,
+          "target_ideal": 3462.1,
+          "target_stretch": 3576.19,
+          "upside_conservative": 6.2,
+          "upside_ideal": 9.2,
+          "upside_stretch": 12.8,
+          "hold_min_days": 5,
+          "hold_max_days": 15,
+          "hold_duration": "5\u201315 trading days",
+          "sell_trigger": "Exit when RSI > 72 or price hits \u20b93,462.10",
+          "hold_note": "Review daily"
+        }
+      },
+      "name": "Trent",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 37.8,
+          "price_band": {
+            "low": 3067.56,
+            "mid": 3172.13,
+            "high": 3276.71,
+            "move_pct_mid": -0.74
+          },
+          "catalyst": "Heavy volume today (7.7x avg) with bull (>50>200)",
+          "primary_risk": "Gap risk at open; size positions accordingly"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 36.6,
+          "price_band": {
+            "low": 2908.91,
+            "mid": 3142.75,
+            "high": 3376.6,
+            "move_pct_mid": -1.66
+          },
+          "catalyst": "Weak setup (33/100) \u2014 expect continued pressure",
+          "primary_risk": "Regime shift or sector rotation could invalidate setup"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 34.8,
+          "price_band": {
+            "low": 2607.75,
+            "mid": 3086.98,
+            "high": 3566.22,
+            "move_pct_mid": -3.41
+          },
+          "catalyst": "Structural weakness; BULL regime adds pressure",
+          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+        }
+      },
+      "narrative": "TRENT scores 33/100 on our engine. Directionless. Neither bulls nor bears have control, and that won't change without a catalyst. The momentum read is weak. RSI at 41 suggests sellers are gradually gaining the upper hand. Volume at 7.7x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Retail is lagging the broader tape (score 33) \u2014 an extra headwind. Watch \u20b93,100 \u2014 a break below opens further downside. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
+      "rank": 14
+    },
+    {
+      "symbol": "AXISBANK",
+      "score": 32,
+      "signal": "AVOID",
+      "confidence": "LOW",
+      "current_price": 1405.4,
+      "change_pct": -1.7,
+      "change": -24.3,
+      "target_price": 1569.46,
+      "stop_loss": 1321.08,
+      "risk_reward": 2.1,
+      "holding_category": "medium",
+      "sector": "Banking",
+      "penalty": 0,
+      "scores": {
+        "trend": 15,
+        "momentum": 12,
+        "volume": 2,
+        "breakout": 0,
+        "price_action": 3
+      },
+      "indicators": {
+        "rsi": 53.3,
+        "macd_signal": "Bearish",
+        "sma_alignment": "Bull (>50>200)",
+        "volume_ratio": 1.03,
+        "week52_pct": 5.1,
+        "bb_position": 0.31,
+        "adx": null
+      },
+      "reasons": [
+        "Bullish SMA alignment",
+        "EMA 12/26 bullish",
+        "RSI ideal zone (53.3)"
+      ],
+      "trade_plan": {
+        "category": "medium",
+        "cat_score": 7,
+        "atr": 29.83,
+        "atr_pct": 2.12,
+        "entry": {
+          "ideal_price": 1390.49,
+          "limit_order": 1389.52,
+          "acceptable_max": 1412.43,
+          "entry_window": "09:15\u201310:15 AM IST",
+          "order_strategy": "Patient limit order",
+          "note": "Prev close \u20b91,405.40 | Dip ~\u20b914.91"
+        },
+        "exit": {
+          "target_conservative": 1509.8,
+          "target_ideal": 1569.46,
+          "target_stretch": 1644.03,
+          "upside_conservative": 8.6,
+          "upside_ideal": 12.9,
+          "upside_stretch": 18.2,
+          "hold_min_days": 30,
+          "hold_max_days": 90,
+          "hold_duration": "4\u201312 weeks",
+          "sell_trigger": "Exit on weekly MACD bearish cross or \u20b91,569.46",
+          "hold_note": "Review weekly"
+        }
+      },
+      "name": "Axis Bank",
+      "verdict": "HOLD",
+      "forecasts": {
+        "1d": {
+          "label": "Tomorrow",
+          "days": 1,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 36.8,
+          "price_band": {
+            "low": 1365.13,
+            "mid": 1397.94,
+            "high": 1430.76,
+            "move_pct_mid": -0.53
+          },
+          "catalyst": "Bull (>50>200) setup, score 32/100",
+          "primary_risk": "Gap risk at open; size positions accordingly"
+        },
+        "1w": {
+          "label": "1 Week",
+          "days": 5,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 35.6,
+          "price_band": {
+            "low": 1315.35,
+            "mid": 1388.72,
+            "high": 1462.1,
+            "move_pct_mid": -1.19
+          },
+          "catalyst": "Weak setup (32/100) \u2014 expect continued pressure",
+          "primary_risk": "Regime shift or sector rotation could invalidate setup"
+        },
+        "1m": {
+          "label": "1 Month",
+          "days": 21,
+          "bias": "Mildly Bearish",
+          "confidence": "Medium",
+          "composite": 33.8,
+          "price_band": {
+            "low": 1220.86,
+            "mid": 1371.23,
+            "high": 1521.59,
+            "move_pct_mid": -2.43
+          },
+          "catalyst": "Structural weakness; BULL regime adds pressure",
+          "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+        }
+      },
+      "narrative": "AXISBANK scores 32/100 on our engine. There's no discernible trend. The stock is range-bound and waiting for direction. RSI 53. Neutral. Nothing to act on from momentum alone. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Watch \u20b91,363 \u2014 a break below opens further downside. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bearish \u2192 Mildly Bearish \u2192 Mildly Bearish.",
       "rank": 15
     }
   ],
   "watchlist": [
     {
-      "symbol": "INDUSINDBK",
-      "name": "IndusInd Bank",
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
       "sector": "Banking",
-      "current_price": 1015.45,
+      "current_price": 518.9,
+      "score": 53,
+      "signal": "WATCH",
+      "reason": "Full bullish SMA alignment"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals",
+      "sector": "Healthcare",
+      "current_price": 9575.5,
       "score": 52,
       "signal": "WATCH",
-      "reason": "Above 200 SMA"
+      "reason": "Full bullish SMA alignment"
     },
     {
       "symbol": "PERSISTENT",
       "name": "Persistent Systems",
       "sector": "IT",
       "current_price": 6429.0,
-      "score": 49,
-      "signal": "WATCH",
-      "reason": "Full bullish SMA alignment"
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "current_price": 520.85,
       "score": 49,
       "signal": "WATCH",
       "reason": "Full bullish SMA alignment"
@@ -3483,11 +3010,11 @@
       "reason": "Full bullish SMA alignment"
     },
     {
-      "symbol": "JSWSTEEL",
-      "name": "JSW Steel",
-      "sector": "Metals",
-      "current_price": 1325.4,
-      "score": 48,
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's",
+      "sector": "Pharma",
+      "current_price": 1395.1,
+      "score": 46,
       "signal": "WATCH",
       "reason": "Full bullish SMA alignment"
     }
@@ -3502,41 +3029,41 @@
       "reason": "Full bullish SMA alignment"
     },
     {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "sector": "NBFC",
+      "current_price": 1088.0,
+      "score": 39,
+      "reason": "Bullish SMA alignment"
+    },
+    {
       "symbol": "EICHERMOT",
       "name": "Eicher Motors",
       "sector": "Automobiles",
-      "current_price": 8411.0,
-      "score": 38,
+      "current_price": 8356.0,
+      "score": 37,
       "reason": "Full bullish SMA alignment"
-    },
-    {
-      "symbol": "TRENT",
-      "name": "Trent",
-      "sector": "Retail",
-      "current_price": 3195.9,
-      "score": 33,
-      "reason": "Bullish SMA alignment"
     }
   ],
   "sector_momentum": [
     {
       "sector": "Pharma",
-      "score": 52,
+      "score": 50,
       "trend": "neutral"
     },
     {
-      "sector": "Infrastructure",
-      "score": 40,
+      "sector": "Healthcare",
+      "score": 44,
       "trend": "down"
     },
     {
-      "sector": "Healthcare",
-      "score": 40,
+      "sector": "Infrastructure",
+      "score": 38,
       "trend": "down"
     },
     {
       "sector": "Banking",
-      "score": 37,
+      "score": 36,
       "trend": "down"
     },
     {
@@ -3550,52 +3077,52 @@
       "trend": "down"
     },
     {
-      "sector": "Electronics",
-      "score": 32,
-      "trend": "down"
-    },
-    {
       "sector": "IT",
-      "score": 29,
-      "trend": "down"
-    },
-    {
-      "sector": "Metals",
-      "score": 27,
+      "score": 28,
       "trend": "down"
     },
     {
       "sector": "Consumer Disc.",
-      "score": 27,
+      "score": 25,
       "trend": "down"
     },
     {
-      "sector": "FMCG",
-      "score": 23,
+      "sector": "Electronics",
+      "score": 25,
       "trend": "down"
     },
     {
       "sector": "Telecom",
       "score": 21,
       "trend": "down"
+    },
+    {
+      "sector": "Automobiles",
+      "score": 20,
+      "trend": "down"
+    },
+    {
+      "sector": "Metals",
+      "score": 18,
+      "trend": "down"
     }
   ],
   "daily_brief": {
-    "generated_at": "2026-12-18T23:17:58.304077+05:30",
-    "date": "2026-12-18",
+    "generated_at": "2026-12-19T12:53:54.745437+05:30",
+    "date": "2026-12-19",
     "source": "rules_engine_v4_news_fusion",
-    "headline": "BULL tape \u2014 3 ADDs, 0 cautious; 138 macro items in focus",
+    "headline": "BULL tape \u2014 4 ADDs, 0 cautious; 124 macro items in focus",
     "regime": {
       "label": "BULL",
       "breadth_pct": 70.8,
-      "momentum_pct": 0.53,
-      "volatility": 2.12,
+      "momentum_pct": 0.38,
+      "volatility": 2.15,
       "notes": "48 stocks analyzed"
     },
     "macro_context": {
       "label": "NEUTRAL",
-      "score": -0.26,
-      "count": 138,
+      "score": -0.22,
+      "count": 124,
       "highlights": [
         {
           "title": "India bonds end week flat as oil spike spooks bulls",
@@ -3607,16 +3134,6 @@
             "Oil & Gas"
           ],
           "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
-        },
-        {
-          "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
-          "source": "Mint Markets",
-          "category": "market",
-          "sentiment": "BULLISH",
-          "sectors": [
-            "Defence"
-          ],
-          "link": "https://www.livemint.com/market/stock-market-news/122-returns-in-2026-so-far-but-motilal-oswal-sees-17-more-gains-in-this-defence-stock-should-you-buy-target-price-11797582306951.html"
         },
         {
           "title": "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
@@ -3639,14 +3156,6 @@
           "link": "https://www.livemint.com/economy/shipping-insurance-sea-trade-container-freight-premiums-indian-traders-11797506397056.html"
         },
         {
-          "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-          "source": "FT Markets",
-          "category": "global",
-          "sentiment": "BULLISH",
-          "sectors": [],
-          "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
-        },
-        {
           "title": "PSU banks lead late rally as Nifty ends above 25,700",
           "source": "Hindu BusinessLine",
           "category": "market",
@@ -3655,21 +3164,37 @@
             "Banking"
           ],
           "link": "https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece"
+        },
+        {
+          "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+          "source": "CNBC World",
+          "category": "global",
+          "sentiment": "BEARISH",
+          "sectors": [],
+          "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+        },
+        {
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "source": "BBC Business",
+          "category": "global",
+          "sentiment": "BEARISH",
+          "sectors": [],
+          "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
-    "key_insight": "Broad-based strength with 71% of names above their 50-day average and median move +0.5% \u2014 the kind of tape where adding quality on 2-3% dips usually pays. Macro flow is neutral with 138 policy/global items in focus \u2014 factor this into position sizing. Sector dispersion is wide: Pharma leads at 52 while Electricals lags at 0 \u2014 a stock-picker's tape.",
+    "key_insight": "Broad-based strength with 71% of names above their 50-day average and median move +0.4% \u2014 the kind of tape where adding quality on 2-3% dips usually pays. Macro flow is neutral with 124 policy/global items in focus \u2014 factor this into position sizing. Sector dispersion is wide: Pharma leads at 50 while Oil & Gas lags at 0 \u2014 a stock-picker's tape.",
     "narrative": [
-      "Regime: BULL \u00b7 breadth 71% \u00b7 median momentum +0.5% \u00b7 ATR 2.1%",
-      "Book: 3 ADD \u00b7 0 ACCUMULATE \u00b7 45 HOLD \u00b7 0 EXIT",
-      "Macro tone: NEUTRAL from 138 items across 11 sources",
-      "Strongest sector: Pharma (avg score 52)"
+      "Regime: BULL \u00b7 breadth 71% \u00b7 median momentum +0.4% \u00b7 ATR 2.1%",
+      "Book: 4 ADD \u00b7 0 ACCUMULATE \u00b7 44 HOLD \u00b7 0 EXIT",
+      "Macro tone: NEUTRAL from 124 items across 11 sources",
+      "Strongest sector: Pharma (avg score 50)"
     ],
     "market_pulse": {
       "total_analyzed": 48,
       "strong_buys": 1,
-      "actionable_buys": 3,
-      "holds": 45,
+      "actionable_buys": 4,
+      "holds": 44,
       "risk_alerts": 0,
       "earnings_blackouts": 0,
       "do_not_trade": 0
@@ -3689,7 +3214,7 @@
         "change_pct": 4.54,
         "price": 1589.5,
         "action": "ADD",
-        "score": 62
+        "score": 60
       },
       {
         "symbol": "PERSISTENT",
@@ -3712,8 +3237,8 @@
         "name": "IndusInd Bank",
         "change_pct": 3.02,
         "price": 1015.45,
-        "action": "HOLD",
-        "score": 52
+        "action": "ADD",
+        "score": 57
       }
     ],
     "top_movers_down": [
@@ -3742,20 +3267,20 @@
         "score": 22
       },
       {
-        "symbol": "POLYCAB",
-        "name": "Polycab India",
-        "change_pct": -1.27,
-        "price": 7337.0,
+        "symbol": "BRITANNIA",
+        "name": "Britannia Industries",
+        "change_pct": -1.11,
+        "price": 4880.0,
         "action": "HOLD",
         "score": 0
       },
       {
-        "symbol": "BEL",
-        "name": "Bharat Electronics",
-        "change_pct": -0.9,
-        "price": 419.2,
+        "symbol": "NESTLEIND",
+        "name": "Nestle India",
+        "change_pct": -0.99,
+        "price": 1302.0,
         "action": "HOLD",
-        "score": 21
+        "score": 6
       }
     ],
     "conviction_board": [
@@ -3769,7 +3294,7 @@
         "rsi": 71.7,
         "trend": "Full Bull (>20>50>200)",
         "reason": "Full bullish SMA alignment",
-        "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.3x volume \u2014 buyers mean business. Volume at 3.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+        "narrative": "The newsflow around SUNPHARMA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. RSI at 72 with 3.0x volume \u2014 buyers mean business. Volume at 3.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b92,171 and pushes towards \u20b92,355 as trend followers pile in. Bear case: a slip below \u20b92,116 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b92,223 with volume expansion. Verdict: STRONG BUY. Entry zone near \u20b92,177 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
@@ -3833,18 +3358,18 @@
         "sector": "Infrastructure",
         "action": "ADD",
         "verdict": "BUY",
-        "score": 67,
+        "score": 65,
         "rsi": 64.3,
         "trend": "Full Bull (>20>50>200)",
         "reason": "Full bullish SMA alignment",
-        "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. The trend is about as clean as it gets \u2014 all moving averages stacked bullishly with price leading the parade. The momentum profile is constructive. RSI at 64 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,346 \u2014 let the trend work. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
+        "narrative": "The newsflow around LT is constructive \u2014 'L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock -' is the lead story driving sentiment. Full bullish alignment. 20 above 50, 50 above 200, price above everything. This is what institutional buying looks like on a chart. Momentum is picking up nicely \u2014 RSI at 64 has room to run before hitting overbought territory. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Infrastructure is lagging the broader tape (score 38) \u2014 an extra headwind. Bull case: sustains above \u20b94,325 and pushes towards \u20b94,574 as trend followers pile in. Bear case: a slip below \u20b94,251 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b94,429 with volume expansion. Verdict: BUY. Entry zone near \u20b94,338 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Bullish.",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
             "days": 1,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 77.8,
+            "composite": 75.8,
             "price_band": {
               "low": 4291.98,
               "mid": 4364.18,
@@ -3859,7 +3384,7 @@
             "days": 5,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 74.2,
+            "composite": 72.2,
             "price_band": {
               "low": 4251.42,
               "mid": 4412.85,
@@ -3874,7 +3399,7 @@
             "days": 21,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 70.6,
+            "composite": 68.6,
             "price_band": {
               "low": 4174.42,
               "mid": 4505.25,
@@ -3901,18 +3426,18 @@
         "sector": "Pharma",
         "action": "ADD",
         "verdict": "BUY",
-        "score": 62,
+        "score": 60,
         "rsi": 78.9,
         "trend": "Full Bull (>20>50>200)",
         "reason": "Full bullish SMA alignment",
-        "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 4.0x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
+        "narrative": "The newsflow around CIPLA is constructive \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' is the lead story driving sentiment. Structurally, this is textbook. Every major moving average is lined up, and dip-buyers have been rewarded consistently. With RSI at 79, this is the part of the move where late buyers provide exit liquidity for early ones. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b91,590 and pushes towards \u20b91,719 as trend followers pile in. Bear case: a slip below \u20b91,551 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b91,628 with volume expansion. Verdict: BUY. Entry zone near \u20b91,594 \u2014 speed matters. Outlook: Bullish \u2192 Bullish \u2192 Mildly Bullish.",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
             "days": 1,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 78.8,
+            "composite": 76.8,
             "price_band": {
               "low": 1572.42,
               "mid": 1610.0,
@@ -3927,7 +3452,7 @@
             "days": 5,
             "bias": "Bullish",
             "confidence": "High",
-            "composite": 72.8,
+            "composite": 70.8,
             "price_band": {
               "low": 1551.31,
               "mid": 1635.33,
@@ -3942,7 +3467,7 @@
             "days": 21,
             "bias": "Mildly Bullish",
             "confidence": "High",
-            "composite": 67.4,
+            "composite": 65.4,
             "price_band": {
               "low": 1456.44,
               "mid": 1628.64,
@@ -3967,134 +3492,68 @@
         "symbol": "INDUSINDBK",
         "name": "IndusInd Bank",
         "sector": "Banking",
-        "action": "HOLD",
-        "verdict": "HOLD",
-        "score": 52,
+        "action": "ADD",
+        "verdict": "BUY",
+        "score": 57,
         "rsi": 65.6,
         "trend": "Above 200 SMA",
         "reason": "Above 200 SMA",
-        "narrative": "INDUSINDBK scores 52/100 on our engine. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Volume at 2.3x average is speaking loudly. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Above \u20b91,015, the setup stays alive. \u20b91,040 is the next hurdle. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Mildly Bullish \u2192 Mildly Bullish \u2192 Neutral.",
+        "narrative": "The newsflow around INDUSINDBK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Price has reclaimed its 200-day average \u2014 the first hurdle for any recovery. But the 50-day hasn't confirmed yet, so this is early days. The momentum profile is constructive. RSI at 66 means the move is early-to-mid phase, not late innings. Above-average volume (1.6x) adds weight to the move. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: momentum carries to \u20b91,099 if volume confirms. Bear case: fades below \u20b9963 \u2014 failed rally territory. Continuation likely above \u20b91,040 with volume expansion. Verdict: BUY. Entry zone near \u20b91,018 \u2014 speed matters. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
             "days": 1,
-            "bias": "Mildly Bullish",
-            "confidence": "Low",
-            "composite": 56.8,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 72.3,
             "price_band": {
-              "low": 991.82,
-              "mid": 1022.4,
-              "high": 1052.98,
-              "move_pct_mid": 0.68
+              "low": 1001.55,
+              "mid": 1032.13,
+              "high": 1062.71,
+              "move_pct_mid": 1.64
             },
-            "catalyst": "Heavy volume today (2.3x avg) with above 200 sma",
-            "primary_risk": "Gap risk at open; size positions accordingly"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1w": {
             "label": "1 Week",
             "days": 5,
             "bias": "Mildly Bullish",
-            "confidence": "Low",
-            "composite": 55.6,
+            "confidence": "Medium",
+            "composite": 66.9,
             "price_band": {
               "low": 962.61,
               "mid": 1030.99,
               "high": 1099.37,
               "move_pct_mid": 1.53
             },
-            "catalyst": "Range-bound week; Above 200 SMA bias",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1m": {
             "label": "1 Month",
             "days": 21,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 53.8,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 61.9,
             "price_band": {
-              "low": 875.31,
-              "mid": 1015.45,
-              "high": 1155.59,
-              "move_pct_mid": 0.0
+              "low": 907.16,
+              "mid": 1047.3,
+              "high": 1187.43,
+              "move_pct_mid": 3.14
             },
-            "catalyst": "Consolidation phase in BULL regime",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           }
         },
         "news_info": {
-          "score": 0,
-          "label": "NEUTRAL",
-          "count": 0,
-          "modifier": 0,
-          "top_headline": null
-        }
-      },
-      {
-        "symbol": "PERSISTENT",
-        "name": "Persistent Systems",
-        "sector": "IT",
-        "action": "HOLD",
-        "verdict": "HOLD",
-        "score": 49,
-        "rsi": 49.5,
-        "trend": "Full Bull (>20>50>200)",
-        "reason": "Full bullish SMA alignment",
-        "narrative": "One thing to watch: momentum is diverging from the trend. The structure is fine but the engine is losing steam. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Momentum is flat \u2014 RSI at 50 sits in no-man's land. The stock is waiting for a trigger. News sentiment is cautious across 2 recent items \u2014 'Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance' (Hindu BusinessLine) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. IT is lagging the broader tape (score 29) \u2014 an extra headwind. Needs to resolve \u20b96,236\u2013\u20b96,583 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
-        "forecasts": {
-          "1d": {
-            "label": "Tomorrow",
-            "days": 1,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 49.3,
-            "price_band": {
-              "low": 6236.27,
-              "mid": 6429.0,
-              "high": 6621.73,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance",
-            "primary_risk": "Gap risk at open; size positions accordingly"
-          },
-          "1w": {
-            "label": "1 Week",
-            "days": 5,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 49.9,
-            "price_band": {
-              "low": 5998.04,
-              "mid": 6429.0,
-              "high": 6859.96,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
-          },
-          "1m": {
-            "label": "1 Month",
-            "days": 21,
-            "bias": "Neutral",
-            "confidence": "Medium",
-            "composite": 49.4,
-            "price_band": {
-              "low": 5545.8,
-              "mid": 6429.0,
-              "high": 7312.2,
-              "move_pct_mid": 0.0
-            },
-            "catalyst": "News flow: Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
-          }
-        },
-        "news_info": {
-          "score": -1.7,
-          "label": "MILDLY_BEARISH",
+          "score": 4.6,
+          "label": "BULLISH",
           "count": 2,
-          "modifier": -3,
-          "top_headline": "Global markets face fresh risks in 2027 as investors underestimate Fed\u2019s hawkish stance",
-          "top_source": "Hindu BusinessLine",
-          "top_link": "https://www.thehindubusinessline.com/markets/global-markets-face-fresh-risks-in-2027-as-investors-underestimate-feds-hawkish-stance/article71830050.ece"
+          "modifier": 7,
+          "top_headline": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "top_source": "Mint Markets",
+          "top_link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
         }
       },
       {
@@ -4103,64 +3562,134 @@
         "sector": "Banking",
         "action": "HOLD",
         "verdict": "HOLD",
-        "score": 49,
-        "rsi": 57.0,
+        "score": 53,
+        "rsi": 62.5,
         "trend": "Full Bull (>20>50>200)",
         "reason": "Full bullish SMA alignment",
-        "narrative": "KOTAKBANK scores 49/100 on our engine. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 57 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 37) \u2014 an extra headwind. Needs to resolve \u20b9505\u2013\u20b9533 before a directional bet pays. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Neutral \u2192 Neutral \u2192 Neutral.",
+        "narrative": "The newsflow around KOTAKBANK is constructive \u2014 'Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank' is the lead story driving sentiment. Moving averages are bullish. Not pristine, but the kind of structure where you buy dips rather than sell rallies. The momentum profile is constructive. RSI at 62 means the move is early-to-mid phase, not late innings. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Banking is lagging the broader tape (score 36) \u2014 an extra headwind. Bull case: sustains above \u20b9519 and pushes towards \u20b9555 as trend followers pile in. Bear case: a slip below \u20b9496 triggers trailing stops and dents the short-term thesis. A push through \u20b9531 triggers the next wave of buying. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
         "forecasts": {
           "1d": {
             "label": "Tomorrow",
             "days": 1,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 53.8,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 68.3,
             "price_band": {
-              "low": 508.41,
-              "mid": 520.85,
-              "high": 533.29,
-              "move_pct_mid": 0.0
+              "low": 512.97,
+              "mid": 526.02,
+              "high": 539.06,
+              "move_pct_mid": 1.37
             },
-            "catalyst": "Full Bull (>20>50>200) setup, score 49/100",
-            "primary_risk": "Gap risk at open; size positions accordingly"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1w": {
             "label": "1 Week",
             "days": 5,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 52.6,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 62.9,
             "price_band": {
-              "low": 493.03,
-              "mid": 520.85,
-              "high": 548.67,
-              "move_pct_mid": 0.0
+              "low": 496.36,
+              "mid": 525.53,
+              "high": 554.7,
+              "move_pct_mid": 1.28
             },
-            "catalyst": "Range-bound week; Full Bull (>20>50>200) bias",
-            "primary_risk": "Regime shift or sector rotation could invalidate setup"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           },
           "1m": {
             "label": "1 Month",
             "days": 21,
-            "bias": "Neutral",
-            "confidence": "Low",
-            "composite": 50.8,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 57.9,
             "price_band": {
-              "low": 463.84,
-              "mid": 520.85,
-              "high": 577.86,
-              "move_pct_mid": 0.0
+              "low": 472.7,
+              "mid": 532.49,
+              "high": 592.27,
+              "move_pct_mid": 2.62
             },
-            "catalyst": "Consolidation phase in BULL regime",
-            "primary_risk": "Macro shocks or earnings surprises are the biggest swing factor"
+            "catalyst": "News flow: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+            "primary_risk": "News-driven spike may fade without volume confirmation"
           }
         },
         "news_info": {
-          "score": 0,
-          "label": "NEUTRAL",
-          "count": 0,
-          "modifier": 0,
-          "top_headline": null
+          "score": 4.6,
+          "label": "BULLISH",
+          "count": 2,
+          "modifier": 7,
+          "top_headline": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+          "top_source": "Mint Markets",
+          "top_link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+        }
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "name": "Apollo Hospitals",
+        "sector": "Healthcare",
+        "action": "HOLD",
+        "verdict": "HOLD",
+        "score": 52,
+        "rsi": 74.4,
+        "trend": "Full Bull (>20>50>200)",
+        "reason": "Full bullish SMA alignment",
+        "narrative": "Overbought on declining volume \u2014 a classic combination for a pullback or at minimum a breather. The trend is solidly positive \u2014 price sits above all key averages, though alignment isn't perfect. Buyers are in control (RSI 74), but the stock is getting ahead of itself. Best entries come after a pause. Newsflow is positive \u2014 1 item in the last 48 hours \u2014 'Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month' (ET Markets) is the headline to watch. The market is helping \u2014 71% breadth in a bullish regime lifts most boats. Bull case: sustains above \u20b99,576 and pushes towards \u20b910,080 as trend followers pile in. Bear case: a slip below \u20b99,258 triggers trailing stops and dents the short-term thesis. Continuation likely above \u20b99,805 with volume expansion. Verdict: HOLD. Own it? Let it work. Don't own it? Cleaner entries exist elsewhere. Outlook: Bullish \u2192 Mildly Bullish \u2192 Mildly Bullish.",
+        "forecasts": {
+          "1d": {
+            "label": "Tomorrow",
+            "days": 1,
+            "bias": "Bullish",
+            "confidence": "Medium",
+            "composite": 68.8,
+            "price_band": {
+              "low": 9491.94,
+              "mid": 9675.77,
+              "high": 9859.59,
+              "move_pct_mid": 1.05
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          },
+          "1w": {
+            "label": "1 Week",
+            "days": 5,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 62.8,
+            "price_band": {
+              "low": 9257.88,
+              "mid": 9668.92,
+              "high": 10079.95,
+              "move_pct_mid": 0.98
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          },
+          "1m": {
+            "label": "1 Month",
+            "days": 21,
+            "bias": "Mildly Bullish",
+            "confidence": "Medium",
+            "composite": 57.4,
+            "price_band": {
+              "low": 8924.57,
+              "mid": 9766.95,
+              "high": 10609.32,
+              "move_pct_mid": 2.0
+            },
+            "catalyst": "News flow: Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+            "primary_risk": "Overbought (RSI 74) \u2014 chase risk high"
+          }
+        },
+        "news_info": {
+          "score": 6.0,
+          "label": "BULLISH",
+          "count": 1,
+          "modifier": 8,
+          "top_headline": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+          "top_source": "ET Markets",
+          "top_link": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms"
         }
       }
     ],
@@ -4173,15 +3702,6 @@
           "RSI 79 overbought"
         ],
         "verdict": "BUY"
-      },
-      {
-        "symbol": "APOLLOHOSP",
-        "name": "Apollo Hospitals",
-        "action": "HOLD",
-        "flags": [
-          "RSI 79 overbought"
-        ],
-        "verdict": "HOLD"
       },
       {
         "symbol": "BHARTIARTL",
@@ -4209,15 +3729,6 @@
           "RSI 19 oversold"
         ],
         "verdict": "HOLD"
-      },
-      {
-        "symbol": "RECLTD",
-        "name": "REC Ltd",
-        "action": "HOLD",
-        "flags": [
-          "RSI 22 oversold"
-        ],
-        "verdict": "HOLD"
       }
     ],
     "breakout_watch": [
@@ -4232,21 +3743,21 @@
         "symbol": "CIPLA",
         "name": "Cipla",
         "pct_from_52h": 0.3,
-        "score": 62,
+        "score": 60,
         "action": "ADD"
       },
       {
         "symbol": "LT",
         "name": "Larsen & Toubro",
         "pct_from_52h": 1.6,
-        "score": 67,
+        "score": 65,
         "action": "ADD"
       }
     ],
     "sector_heatmap": [
       {
         "sector": "Pharma",
-        "avg_score": 56.2,
+        "avg_score": 54.0,
         "count": 4,
         "trend": "flat",
         "news_count": 4,
@@ -4254,7 +3765,7 @@
       },
       {
         "sector": "Healthcare",
-        "avg_score": 48.0,
+        "avg_score": 52.0,
         "count": 1,
         "trend": "flat",
         "news_count": 0,
@@ -4262,7 +3773,7 @@
       },
       {
         "sector": "Infrastructure",
-        "avg_score": 42.0,
+        "avg_score": 40.0,
         "count": 2,
         "trend": "down",
         "news_count": 2,
@@ -4270,7 +3781,7 @@
       },
       {
         "sector": "Banking",
-        "avg_score": 37.2,
+        "avg_score": 38.2,
         "count": 6,
         "trend": "down",
         "news_count": 24,
@@ -4281,8 +3792,8 @@
         "avg_score": 33.0,
         "count": 2,
         "trend": "down",
-        "news_count": 5,
-        "news_label": "BULLISH"
+        "news_count": 2,
+        "news_label": "NEUTRAL"
       },
       {
         "sector": "Retail",
@@ -4293,41 +3804,25 @@
         "news_label": "NEUTRAL"
       },
       {
-        "sector": "Electronics",
-        "avg_score": 32.0,
-        "count": 1,
-        "trend": "down",
-        "news_count": 0,
-        "news_label": "NEUTRAL"
-      },
-      {
         "sector": "IT",
-        "avg_score": 29.2,
+        "avg_score": 28.0,
         "count": 6,
         "trend": "down",
         "news_count": 0,
         "news_label": "NEUTRAL"
       },
       {
-        "sector": "Metals",
-        "avg_score": 27.0,
-        "count": 3,
-        "trend": "down",
-        "news_count": 8,
-        "news_label": "BEARISH"
-      },
-      {
         "sector": "Consumer Disc.",
-        "avg_score": 27.0,
+        "avg_score": 25.0,
         "count": 1,
         "trend": "down",
         "news_count": 0,
         "news_label": "NEUTRAL"
       },
       {
-        "sector": "FMCG",
-        "avg_score": 23.8,
-        "count": 5,
+        "sector": "Electronics",
+        "avg_score": 25.0,
+        "count": 1,
         "trend": "down",
         "news_count": 0,
         "news_label": "NEUTRAL"
@@ -4338,6 +3833,22 @@
         "count": 1,
         "trend": "down",
         "news_count": 7,
+        "news_label": "BEARISH"
+      },
+      {
+        "sector": "Automobiles",
+        "avg_score": 20.0,
+        "count": 4,
+        "trend": "down",
+        "news_count": 0,
+        "news_label": "NEUTRAL"
+      },
+      {
+        "sector": "Metals",
+        "avg_score": 18.7,
+        "count": 3,
+        "trend": "down",
+        "news_count": 9,
         "news_label": "BEARISH"
       }
     ],
@@ -4359,7 +3870,7 @@
         "symbol": "LT",
         "name": "Larsen & Toubro",
         "price": 4324.8,
-        "instruction": "GTC limit \u2264 \u20b94,346",
+        "instruction": "GTC limit \u2264 \u20b94,338",
         "reason": "Full bullish SMA alignment",
         "confidence": "HIGH",
         "verdict": "BUY"
@@ -4372,6 +3883,17 @@
         "price": 1589.5,
         "instruction": "GTC limit \u2264 \u20b91,594",
         "reason": "Full bullish SMA alignment",
+        "confidence": "MEDIUM",
+        "verdict": "BUY"
+      },
+      {
+        "priority": 3,
+        "type": "ADD",
+        "symbol": "INDUSINDBK",
+        "name": "IndusInd Bank",
+        "price": 1015.45,
+        "instruction": "GTC limit \u2264 \u20b91,018",
+        "reason": "Above 200 SMA",
         "confidence": "MEDIUM",
         "verdict": "BUY"
       }
@@ -4456,16 +3978,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms"
       },
       {
-        "title": "Why US stocks are rising: Nasdaq, S&P surge over 2% as chip stocks extend rally",
-        "source": "ET Markets",
-        "category": "market",
-        "sentiment": "BULLISH",
-        "tickers": [],
-        "sectors": [],
-        "published": "2026-12-17T14:39:21+00:00",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms"
-      },
-      {
         "title": "L&T Finance stock up 247% in 5 yrs: ICICI Securities sees 39% upside in NBFC stock - Should you buy? Target price",
         "source": "Mint Markets",
         "category": "market",
@@ -4478,44 +3990,57 @@
         "link": "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html"
       },
       {
-        "title": "Indian Hotels, Lemon Tree, Ventive: Why Motilal Oswal is bullish on hospitality stocks, sees up to 33% upside",
-        "source": "Mint Markets",
+        "title": "Positive Breakout: These 5 stocks closed above their 200-DMAs",
+        "source": "ET Markets",
         "category": "market",
         "sentiment": "BULLISH",
         "tickers": [],
         "sectors": [],
-        "published": "2026-12-18T10:23:24+00:00",
-        "link": "https://www.livemint.com/market/stock-market-news/indian-hotels-lemon-tree-ventive-why-motilal-oswal-is-bullish-on-hospitality-stocks-sees-up-to-33-upside-11797588737838.html"
+        "published": "2026-12-18T03:05:02+00:00",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136838234.cms"
       },
       {
-        "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
+        "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
         "source": "Mint Markets",
         "category": "market",
         "sentiment": "BULLISH",
+        "tickers": [
+          "KOTAKBANK",
+          "INDUSINDBK"
+        ],
+        "sectors": [],
+        "published": "2026-12-18T17:47:33+00:00",
+        "link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+      },
+      {
+        "title": "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
+        "source": "Mint Markets",
+        "category": "market",
+        "sentiment": "BEARISH",
         "tickers": [],
         "sectors": [
-          "Defence"
+          "Power"
         ],
-        "published": "2026-12-18T08:57:13+00:00",
-        "link": "https://www.livemint.com/market/stock-market-news/122-returns-in-2026-so-far-but-motilal-oswal-sees-17-more-gains-in-this-defence-stock-should-you-buy-target-price-11797582306951.html"
+        "published": "2026-12-18T11:37:18+00:00",
+        "link": "https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html"
       },
       {
-        "title": "287% return in 3 yrs: Multibagger jewellery stock to invest in subsidiary after \u20b91000 cr QIP fundraise. Do you own it?",
+        "title": "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally",
         "source": "Mint Markets",
         "category": "market",
         "sentiment": "BULLISH",
         "tickers": [],
         "sectors": [],
-        "published": "2026-12-18T08:04:22+00:00",
-        "link": "https://www.livemint.com/market/stock-market-news/287-return-in-3-yrs-multibagger-jewellery-stock-to-invest-in-subsidiary-after-rs-1000-cr-qip-fundraise-do-you-own-it-11797580659310.html"
+        "published": "2026-12-18T11:12:17+00:00",
+        "link": "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
       }
     ],
     "news_stats": {
-      "total_items": 246,
+      "total_items": 232,
       "sources": 11,
-      "with_tickers": 26,
-      "bullish": 65,
-      "bearish": 57
+      "with_tickers": 28,
+      "bullish": 58,
+      "bearish": 52
     }
   }
 }
