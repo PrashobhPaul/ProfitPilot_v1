@@ -1,9 +1,8 @@
-Session: 2026-12-21
-Generated: 2026-12-22T01:26:38+05:30
+Session: 2026-12-22
+Generated: 2026-12-22T23:10:22+05:30
 Status: ok
 
-Stock watch 2026-12-21 — 4 changes
-- Eternal (Zomato): BOOK_PROFIT (was HOLD) — at 52-week high with RSI 81, up 74%
-- BSE: moved +9.2% today to ₹4,317.10
-- HDFC Bank: negative news: "HDFC Bank shares dip after flat opening; down 0.39% weekly"
-- Urban Company: moved +7.8% today to ₹206.25
+Stock watch 2026-12-22 — 3 changes
+- SBI Cards & Payment: BROKEN (was HOLD) — -22% down and below falling 200-day average
+- BLS Internatl. Serv.: moved -5.8% today to ₹277.44
+- Eternal (Zomato): HOLD (was BOOK_PROFIT) — back to normal
